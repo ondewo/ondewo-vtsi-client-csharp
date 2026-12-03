@@ -236,11 +236,8 @@ namespace Ondewo.Vtsi.Client.Tests
             Assert.All(gh, line => Assert.Contains("GH_TOKEN=\"$$GITHUB_GH_TOKEN\" $(GH) ", line.Text, StringComparison.Ordinal));
             Assert.DoesNotContain(RecipeLines, line => line.Text.Contains("auth login", StringComparison.Ordinal));
             Assert.DoesNotContain(RecipeLines, line => Regex.IsMatch(line.Text, @"\b(?:sudo|unzip)\b"));
-            // "already exists" on nuget.org is a failure, never a silent no-op - here and in release.yml.
+            // "already exists" on nuget.org is a failure, never a silent no-op.
             Assert.DoesNotContain(RecipeLines, line => line.Text.Contains("--skip-duplicate", StringComparison.Ordinal));
-            Assert.All(Workflows(), workflow => Assert.DoesNotContain(
-                RunScriptLines(File.ReadAllLines(workflow)),
-                line => line.Text.Contains("--skip-duplicate", StringComparison.Ordinal)));
         }
 
         /// <summary>Every image the release runs is pinned by exact version AND digest, and the SDK pin exists once.</summary>
@@ -305,65 +302,18 @@ namespace Ondewo.Vtsi.Client.Tests
         }
 
         [Fact]
-        public void NoWorkflowInterpolatesASecretIntoARunScript()
+        public void NoWorkflowReadsAGitHubSecretOrPublishes()
         {
-            // `${{ secrets.X }}` inside run: is substituted into the script text, i.e. bash's argv and
-            // the step log; it belongs in env: and the script reads $X.
-            foreach (string workflow in Workflows())
+            // A release runs only on the release host, with the credentials from ondewo-devops-accounts: no credential is stored in GitHub, and no workflow pushes to nuget.org or creates a release.
+            List<string> workflows = Workflows().ToList();
+            Assert.NotEmpty(workflows);
+            var forbidden = new Regex(@"secrets\.|nuget push|push_to_nuget|make publish\b|push_to_gh|release create|ondewo_release|make release\b");
+            foreach (string workflow in workflows)
             {
-                Assert.Empty(RunScriptLines(File.ReadAllLines(workflow))
-                    .Where(line => line.Text.Contains("${{ secrets.", StringComparison.Ordinal))
+                Assert.Empty(File.ReadAllLines(workflow)
+                    .Select((text, index) => (Line: index + 1, Text: text))
+                    .Where(line => forbidden.IsMatch(line.Text))
                     .Select(line => $"{Path.GetFileName(workflow)}:{line.Line}: {line.Text.Trim()}"));
-            }
-        }
-
-        [Fact]
-        public void TheWorkflowScanSeesRunScripts()
-        {
-            // Guards RunScriptLines: a block scalar and a one-line run: are both recognised, with: is not.
-            string[] sample =
-            {
-                "    steps:",
-                "      - name: a",
-                "        run: echo ${{ secrets.ONE }}",
-                "      - name: b",
-                "        with:",
-                "          token: ${{ secrets.TWO }}",
-                "      - run: |",
-                "          set -eu",
-                "          curl ${{ secrets.THREE }}",
-                "        env:",
-                "          X: ${{ secrets.FOUR }}",
-            };
-            List<string> hits = RunScriptLines(sample).Where(l => l.Text.Contains("secrets.", StringComparison.Ordinal)).Select(l => l.Text.Trim()).ToList();
-
-            Assert.Equal(new[] { "run: echo ${{ secrets.ONE }}", "curl ${{ secrets.THREE }}" }, hits);
-        }
-
-        /// <summary>The lines of every <c>run:</c> script (one-line or block scalar), 1-based.</summary>
-        private static IEnumerable<(int Line, string Text)> RunScriptLines(string[] lines)
-        {
-            var run = new Regex(@"^(?<indent>\s*)(?:-\s+)?run:\s*(?<value>.*)$");
-            for (int i = 0; i < lines.Length; i++)
-            {
-                Match match = run.Match(lines[i]);
-                if (!match.Success)
-                {
-                    continue;
-                }
-
-                yield return (i + 1, lines[i]);
-                int keyIndent = lines[i].IndexOf("run:", StringComparison.Ordinal);
-                for (int j = i + 1; j < lines.Length; j++)
-                {
-                    string next = lines[j];
-                    if (next.Trim().Length > 0 && next.Length - next.TrimStart().Length <= keyIndent)
-                    {
-                        break;
-                    }
-
-                    yield return (j + 1, next);
-                }
             }
         }
 

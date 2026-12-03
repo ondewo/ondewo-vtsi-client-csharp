@@ -50,9 +50,7 @@ ONDEWO_PROTO_COMPILER_GIT_BRANCH=tags/5.17.0
 
 # You need to set up an access token at https://github.com/settings/tokens - permissions are important
 GITHUB_GH_TOKEN?=ENTER_YOUR_TOKEN_HERE
-# You need to set up an API key at https://www.nuget.org/account/apikeys, scoped to
-# "Push" for the glob pattern Ondewo.*. Released from ondewo-devops-accounts/account_nuget.env
-# (see run_release_with_devops) and from the NUGET_API_KEY GitHub secret in release.yml.
+# You need to set up an API key at https://www.nuget.org/account/apikeys, scoped to "Push" for the glob pattern Ondewo.*. It is read only from ondewo-devops-accounts/account_nuget.env (see run_release_with_devops): no credential is stored in GitHub, and no workflow publishes.
 NUGET_API_KEY?=ENTER_HERE_YOUR_NUGET_API_KEY
 NUGET_SOURCE?=https://api.nuget.org/v3/index.json
 
@@ -420,10 +418,7 @@ checkout_defined_submodule_versions: ## Check out the submodule versions pinned 
 #                              FAILS (no identity, say) stops the release instead of tagging the
 #                              previous commit, which `-git commit` used to do
 #   push_to_nuget -> verify_nuget_published
-#                              nuget.org is driven from this host, so it goes BEFORE anything reaches
-#                              origin: a version nuget.org rejects leaves no branch or tag behind, and
-#                              the tag - which triggers release.yml - only appears once nuget.org
-#                              serves the package (release.yml then finds it there and pushes nothing)
+#                              nuget.org is driven from this host, so it goes BEFORE anything reaches origin: a version nuget.org rejects leaves no branch or tag behind, and the tag only appears once nuget.org serves the package
 #   git push -> release branch -> tag -> GitHub release -> release_verify
 release: ## Automate the entire release process
 	@echo "$(BLUE)[INFO]$(NC) Start release ${ONDEWO_VTSI_VERSION}"
@@ -615,9 +610,7 @@ verify_gh_release: ## Assert the GitHub release exists and its notes are not emp
 publish: publish_dry_run push_to_nuget verify_nuget_published ## Verify the packed package, publish it to nuget.org and wait until nuget.org serves it
 	@echo "$(GREEN)[SUCCESS]$(NC) ${OndewoPackageId} ${ONDEWO_VTSI_VERSION} published to ${NUGET_SOURCE}"
 
-# The credential-free half of `publish`, and the only half CI ever runs. It exercises the whole
-# packaging path - pack, metadata, installability - so a package that nuget.org would reject, or
-# that nobody could consume, fails on an ordinary push instead of in the middle of a release.
+# The credential-free half of `publish`. It exercises the whole packaging path - pack, metadata, installability - so a package that nuget.org would reject, or that nobody could consume, fails before `release` commits or pushes anything instead of in the middle of a release.
 publish_dry_run: pack verify_nupkg_metadata verify_nupkg_installs ## Exercise the full packaging path without any credential
 	@echo "$(GREEN)[SUCCESS]$(NC) ${NUPKG} is ready to publish - run 'make publish' with NUGET_API_KEY set"
 
@@ -772,10 +765,6 @@ NUGET_SERVES_VERSION=listed=no ; served=no ; \
 	echo "$(BLUE)[INFO]$(NC) nuget.org: ${ONDEWO_VTSI_VERSION} listed=$$listed, .nupkg HTTP $$code" ; \
 	[ "$$listed" = yes ] && [ "$$served" = yes ]
 unexport NUGET_SERVES_VERSION
-
-# release.yml uses it to see that `make release` already pushed the version.
-check_nuget_serves_version: ## Exit 0 if nuget.org lists ONDEWO_VTSI_VERSION and serves its .nupkg (one look, read-only)
-	@$(NUGET_SERVES_VERSION)
 
 # Read-only. A fresh upload is validated and indexed before nuget.org serves it, so this polls
 # (NUGET_VERIFY_ATTEMPTS x NUGET_VERIFY_INTERVAL_S, 15 minutes by default) and fails the release when

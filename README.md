@@ -405,11 +405,7 @@ make pack              ## dotnet pack into nupkg/ (.nupkg + .snupkg)
 make publish_dry_run   ## pack + verify the package is publishable, no credential needed
 ```
 
-None of these needs the submodules or the network beyond NuGet — they work on a plain clone, which is exactly
-what CI runs: `.github/workflows/ci.yml` builds and tests the **committed** stubs and never builds the compiler
-image. A host without a .NET SDK needs only docker: the `Makefile` then puts `tools/dotnet-in-docker` on `PATH`,
-which runs every `dotnet` command in `mcr.microsoft.com/dotnet/sdk:10.0.401-noble`, pinned by digest, as your
-own user.
+None of these needs the submodules or the network beyond NuGet — they work on a plain clone. CI runs the first two the same way: `.github/workflows/ci.yml` builds and tests the **committed** stubs, never builds the compiler image and packs or publishes nothing — it is a test gate, not part of the release. A host without a .NET SDK needs only docker: the `Makefile` then puts `tools/dotnet-in-docker` on `PATH`, which runs every `dotnet` command in `mcr.microsoft.com/dotnet/sdk:10.0.401-noble`, pinned by digest, as your own user.
 
 `make test` runs the suite under `tests/` and fails when coverage of the **hand-written** sources drops below
 `COVERAGE_THRESHOLD` (100%). Everything under `api/` is excluded from the metric — it is machine output, and a
@@ -447,6 +443,8 @@ Hand-written code is what the coverage gate measures, so anything added here nee
 100% line, branch and method coverage of everything outside `api/`.
 
 ## Releasing
+
+A release runs entirely on the machine that runs `make ondewo_release`, the NuGet push and the GitHub release included. No GitHub workflow packs or publishes anything, and no credential is stored in GitHub: `GITHUB_GH_TOKEN` and `NUGET_API_KEY` live only in the `ondewo-devops-accounts` repository.
 
 Bump `ONDEWO_VTSI_VERSION` in the `Makefile`, add a non-empty `RELEASE.md` section under the heading
 `## Release ONDEWO VTSI Csharp Client <version>` (matched exactly and anchored, so `9.1.1` never matches a `9.1.10`
@@ -506,7 +504,7 @@ a gh config on the release host and a stale `GH_TOKEN` / `GITHUB_TOKEN` in your 
 | `pack`              | `dotnet pack` into `nupkg/` — the `.nupkg` and the `.snupkg` symbol package          |
 | `verify_nupkg_metadata` | reads the nuspec back out of the packed `.nupkg` and fails on missing metadata  |
 | `verify_nupkg_installs` | restores the packed `.nupkg` from a local folder feed into a throwaway consumer  |
-| `publish_dry_run`   | the three above — **needs no credential**, and is what `ci.yml` runs on every push   |
+| `publish_dry_run`   | the three above — **needs no credential**                                            |
 | `check_nuget_api_key_valid` | read-only: nuget.org accepts `NUGET_API_KEY` for pushing this package        |
 | `push_to_nuget`     | `dotnet nuget push` to `NUGET_SOURCE`, **without** `--skip-duplicate`: "already exists" fails |
 | `verify_nuget_published` | read-only: polls until nuget.org lists the version and serves its `.nupkg`    |
@@ -514,18 +512,12 @@ a gh config on the release host and a stale `GH_TOKEN` / `GITHUB_TOKEN` in your 
 
 `NUGET_API_KEY` must be an API key scoped to **Push** for the glob pattern `Ondewo.*`, stored in
 `ondewo-devops-accounts/account_nuget.env`. nuget.org API keys expire (at most 365 days): when the preflight reports
-`nuget.org refused NUGET_API_KEY (HTTP 403)`, renew the key there and in the `NUGET_API_KEY` repository secret.
+`nuget.org refused NUGET_API_KEY (HTTP 403)`, renew the key there and in `account_nuget.env`.
 Pushing the `.nupkg` uploads the `.snupkg` beside it automatically.
 
 Publishing needs **.NET SDK 10.0.400 or newer**: `dotnet nuget push` reads `NUGET_API_KEY` from the environment
 only from that SDK on. `check_nuget_push_sdk` checks for it before anything is committed (and `push_to_nuget` again)
-instead of pushing without a key. The pinned SDK image and `release.yml`'s `dotnet-version: '10.0.x'` satisfy it.
-
-Pushing a version tag (`8.7.0`, `8.7.0-rc.1` — the shape `make create_release_tag` writes) also triggers
-`.github/workflows/release.yml`, which re-runs the test and dry-run gates on the tagged tree. `make release` has
-already published by then, so the workflow finds the version on nuget.org, says so and pushes nothing; for a tag
-cut any other way it pushes with the `NUGET_API_KEY` **repository secret** (failing loudly without it), and either
-way it ends by verifying that nuget.org serves the version.
+instead of pushing without a key. The pinned SDK image satisfies it.
 
 ## Contributing
 
