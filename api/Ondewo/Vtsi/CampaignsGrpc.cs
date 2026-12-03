@@ -46,7 +46,7 @@ namespace Ondewo.Vtsi {
   ///
   /// So a campaign default is a per-call value for every call that does not set its own: it wins over the deployment-wide setting. Example: a campaign whose &lt;code>campaign_common_services_config.voice_interaction_config.interruption_handling_config&lt;/code> sets &lt;code>enabled = true&lt;/code> lets the callee interrupt the bot on every call of the campaign; an entry that sets &lt;code>enabled = false&lt;/code> turns it off for that one call only.
   ///
-  /// Partial responses: &lt;code>ListCampaigns&lt;/code>, &lt;code>ListCampaignCalls&lt;/code>, &lt;code>CreateCampaign&lt;/code>, &lt;code>GetCampaign&lt;/code>, &lt;code>UpdateCampaign&lt;/code>, &lt;code>DeleteCampaign&lt;/code> (paths of &lt;code>DeleteCampaignResponse&lt;/code>), the four lifecycle RPCs &lt;code>StartCampaign&lt;/code>, &lt;code>StopCampaign&lt;/code>, &lt;code>HardStopCampaign&lt;/code> and &lt;code>ResumeCampaign&lt;/code>, &lt;code>CloneCampaign&lt;/code> and &lt;code>GetCampaignCall&lt;/code> accept an optional &lt;code>field_mask&lt;/code> naming the field paths of the returned resource (for a listing: of each listed element) to populate. A mask never changes what the RPC does. Unset or empty returns every field (one exception: &lt;code>ListCampaigns&lt;/code> returns &lt;code>campaign_callers&lt;/code> and &lt;code>campaign_callers_truncated&lt;/code> only when its mask names them); the identifying &lt;code>name&lt;/code> is always populated; an unknown path is rejected with &lt;code>INVALID_ARGUMENT&lt;/code> naming it; nested paths through singular message fields (e.g. &lt;code>statistics.completed&lt;/code>) are allowed, a path below a repeated or map field is not. The mask is applied after any role-based redaction, so it can only narrow what the caller may see.
+  /// Partial responses: &lt;code>ListCampaigns&lt;/code>, &lt;code>ListCampaignCalls&lt;/code>, &lt;code>CreateCampaign&lt;/code>, &lt;code>GetCampaign&lt;/code>, &lt;code>UpdateCampaign&lt;/code>, &lt;code>DeleteCampaign&lt;/code> (paths of &lt;code>DeleteCampaignResponse&lt;/code>), the four lifecycle RPCs &lt;code>StartCampaign&lt;/code>, &lt;code>StopCampaign&lt;/code>, &lt;code>HardStopCampaign&lt;/code> and &lt;code>ResumeCampaign&lt;/code>, &lt;code>CloneCampaign&lt;/code> and &lt;code>GetCampaignCall&lt;/code> accept an optional &lt;code>field_mask&lt;/code> naming the field paths of the returned resource (for a listing: of each listed element) to populate. A mask never changes what the RPC does. Unset or empty returns every field (one exception: &lt;code>ListCampaigns&lt;/code> returns &lt;code>campaign_callers&lt;/code>, &lt;code>campaign_callers_truncated&lt;/code> and &lt;code>outcome_configurations&lt;/code> only when its mask names them); the identifying &lt;code>name&lt;/code> is always populated; an unknown path is rejected with &lt;code>INVALID_ARGUMENT&lt;/code> naming it; nested paths through singular message fields (e.g. &lt;code>statistics.completed&lt;/code>) are allowed, a path below a repeated or map field is not. The mask is applied after any role-based redaction, so it can only narrow what the caller may see.
   ///
   /// Callers and calls of a campaign: &lt;code>Campaign.campaign_callers&lt;/code> names the callers that placed its calls (bounded); &lt;code>Calls.ListCallers&lt;/code> with &lt;code>ListCallersRequest.campaign_name&lt;/code> / &lt;code>campaign_display_name&lt;/code> lists them paginated as &lt;code>Caller&lt;/code> resources, and &lt;code>Calls.ListCalls&lt;/code> with &lt;code>CallFilter.campaign_name&lt;/code> / &lt;code>campaign_display_name&lt;/code> lists the calls they placed as &lt;code>Call&lt;/code> resources.
   ///
@@ -294,7 +294,8 @@ namespace Ondewo.Vtsi {
       /// &lt;p>Errors: &lt;code>NOT_FOUND&lt;/code> if the project does not exist; &lt;code>ALREADY_EXISTS&lt;/code> if
       /// the &lt;code>display_name&lt;/code> is used in the project; &lt;code>INVALID_ARGUMENT&lt;/code> for a malformed
       /// &lt;code>vtsi_project_name&lt;/code>, an output-only field that was set, an out-of-range value, an invalid
-      /// &lt;code>calling_window&lt;/code>, a malformed &lt;code>idempotency_key&lt;/code>, an &lt;code>idempotency_key&lt;/code>
+      /// &lt;code>calling_window&lt;/code> or &lt;code>outcome_configurations&lt;/code>, a malformed
+      /// &lt;code>idempotency_key&lt;/code>, an &lt;code>idempotency_key&lt;/code>
       /// reused with a different request or an unknown &lt;code>field_mask&lt;/code> path; &lt;code>ABORTED&lt;/code> while
       /// a first attempt with the same &lt;code>idempotency_key&lt;/code> is still running.&lt;/p>
       /// </summary>
@@ -327,7 +328,8 @@ namespace Ondewo.Vtsi {
       /// &lt;p>Updates the fields named in &lt;code>update_mask&lt;/code>: &lt;code>display_name&lt;/code>,
       /// &lt;code>max_parallel_calls&lt;/code>, &lt;code>max_attempts&lt;/code>, &lt;code>retry_delay&lt;/code>,
       /// &lt;code>campaign_common_services_config&lt;/code>, &lt;code>campaign_sip_caller_config&lt;/code> and
-      /// &lt;code>calling_window&lt;/code> (each also by a nested sub-path). Allowed in every state. A changed
+      /// &lt;code>calling_window&lt;/code> (each also by a nested sub-path), and &lt;code>outcome_configurations&lt;/code> (the
+      /// whole list only). Allowed in every state. A changed
       /// &lt;code>calling_window&lt;/code> applies from the next dispatch decision (within about one second); it never
       /// ends a running call. Lowering &lt;code>max_parallel_calls&lt;/code>
       /// never ends a running call: the campaign starts no new call until fewer than the new maximum are
@@ -338,8 +340,9 @@ namespace Ondewo.Vtsi {
       /// &lt;p>Emits &lt;code>VTSI_EVENT_CAMPAIGN_UPDATED&lt;/code> (attribute &lt;code>updated_fields&lt;/code>) and, when
       /// &lt;code>max_parallel_calls&lt;/code> changed, &lt;code>VTSI_EVENT_CAMPAIGN_MAX_PARALLEL_CALLS_CHANGED&lt;/code>.&lt;/p>
       /// &lt;p>Errors: &lt;code>NOT_FOUND&lt;/code>; &lt;code>INVALID_ARGUMENT&lt;/code> for an empty mask, an unknown,
-      /// output-only or immutable path, an out-of-range value, an invalid &lt;code>calling_window&lt;/code> or an
-      /// unknown &lt;code>field_mask&lt;/code> path; &lt;code>ALREADY_EXISTS&lt;/code> for a
+      /// output-only or immutable path, a path below &lt;code>outcome_configurations&lt;/code>, an out-of-range value,
+      /// an invalid &lt;code>calling_window&lt;/code> or &lt;code>outcome_configurations&lt;/code>, or an unknown
+      /// &lt;code>field_mask&lt;/code> path; &lt;code>ALREADY_EXISTS&lt;/code> for a
       /// &lt;code>display_name&lt;/code> used by another campaign of the project; &lt;code>ABORTED&lt;/code> when a concurrent
       /// update of the same campaign won (nothing was written; retry).&lt;/p>
       /// </summary>
@@ -388,8 +391,9 @@ namespace Ondewo.Vtsi {
       /// <summary>
       /// &lt;p>Lists the campaigns of a project, filtered, ordered by &lt;code>ListCampaignsRequest.order_by&lt;/code>
       /// (newest first by default) and paged, each with its
-      /// statistics. &lt;code>campaign_callers&lt;/code> and &lt;code>campaign_callers_truncated&lt;/code> are left empty
-      /// unless &lt;code>field_mask&lt;/code> names them, and a page that carries them holds at most 20 campaigns (see
+      /// statistics. &lt;code>campaign_callers&lt;/code>, &lt;code>campaign_callers_truncated&lt;/code> and
+      /// &lt;code>outcome_configurations&lt;/code> are left empty unless &lt;code>field_mask&lt;/code> names them, and a page
+      /// that carries the callers holds at most 20 campaigns (see
       /// &lt;code>ListCampaignsRequest.field_mask&lt;/code>).&lt;/p>
       /// &lt;p>Errors: &lt;code>NOT_FOUND&lt;/code> if the project does not exist; &lt;code>INVALID_ARGUMENT&lt;/code>
       /// for a malformed &lt;code>vtsi_project_name&lt;/code>, a negative &lt;code>page_size&lt;/code>, a foreign
@@ -665,7 +669,8 @@ namespace Ondewo.Vtsi {
       /// stored credentials of its call defaults are preserved without ever being returned to the client (a
       /// Get-then-Create round trip would copy the REDACTED defaults). Copied: &lt;code>max_parallel_calls&lt;/code>,
       /// &lt;code>max_attempts&lt;/code>, &lt;code>retry_delay&lt;/code>, &lt;code>campaign_common_services_config&lt;/code>,
-      /// &lt;code>campaign_sip_caller_config&lt;/code> and &lt;code>calling_window&lt;/code>. Not copied: the state (the
+      /// &lt;code>campaign_sip_caller_config&lt;/code>, &lt;code>calling_window&lt;/code> and
+      /// &lt;code>outcome_configurations&lt;/code>. Not copied: the state (the
       /// clone is &lt;code>CAMPAIGN_STATE_CREATED&lt;/code>), statistics, callers and every other output-only
       /// field.&lt;/p>
       /// &lt;p>With &lt;code>include_calls&lt;/code>, the source&amp;apos;s calls whose state is in &lt;code>call_states&lt;/code>
@@ -739,7 +744,8 @@ namespace Ondewo.Vtsi {
       /// &lt;p>Errors: &lt;code>NOT_FOUND&lt;/code> if the project does not exist; &lt;code>ALREADY_EXISTS&lt;/code> if
       /// the &lt;code>display_name&lt;/code> is used in the project; &lt;code>INVALID_ARGUMENT&lt;/code> for a malformed
       /// &lt;code>vtsi_project_name&lt;/code>, an output-only field that was set, an out-of-range value, an invalid
-      /// &lt;code>calling_window&lt;/code>, a malformed &lt;code>idempotency_key&lt;/code>, an &lt;code>idempotency_key&lt;/code>
+      /// &lt;code>calling_window&lt;/code> or &lt;code>outcome_configurations&lt;/code>, a malformed
+      /// &lt;code>idempotency_key&lt;/code>, an &lt;code>idempotency_key&lt;/code>
       /// reused with a different request or an unknown &lt;code>field_mask&lt;/code> path; &lt;code>ABORTED&lt;/code> while
       /// a first attempt with the same &lt;code>idempotency_key&lt;/code> is still running.&lt;/p>
       /// </summary>
@@ -763,7 +769,8 @@ namespace Ondewo.Vtsi {
       /// &lt;p>Errors: &lt;code>NOT_FOUND&lt;/code> if the project does not exist; &lt;code>ALREADY_EXISTS&lt;/code> if
       /// the &lt;code>display_name&lt;/code> is used in the project; &lt;code>INVALID_ARGUMENT&lt;/code> for a malformed
       /// &lt;code>vtsi_project_name&lt;/code>, an output-only field that was set, an out-of-range value, an invalid
-      /// &lt;code>calling_window&lt;/code>, a malformed &lt;code>idempotency_key&lt;/code>, an &lt;code>idempotency_key&lt;/code>
+      /// &lt;code>calling_window&lt;/code> or &lt;code>outcome_configurations&lt;/code>, a malformed
+      /// &lt;code>idempotency_key&lt;/code>, an &lt;code>idempotency_key&lt;/code>
       /// reused with a different request or an unknown &lt;code>field_mask&lt;/code> path; &lt;code>ABORTED&lt;/code> while
       /// a first attempt with the same &lt;code>idempotency_key&lt;/code> is still running.&lt;/p>
       /// </summary>
@@ -785,7 +792,8 @@ namespace Ondewo.Vtsi {
       /// &lt;p>Errors: &lt;code>NOT_FOUND&lt;/code> if the project does not exist; &lt;code>ALREADY_EXISTS&lt;/code> if
       /// the &lt;code>display_name&lt;/code> is used in the project; &lt;code>INVALID_ARGUMENT&lt;/code> for a malformed
       /// &lt;code>vtsi_project_name&lt;/code>, an output-only field that was set, an out-of-range value, an invalid
-      /// &lt;code>calling_window&lt;/code>, a malformed &lt;code>idempotency_key&lt;/code>, an &lt;code>idempotency_key&lt;/code>
+      /// &lt;code>calling_window&lt;/code> or &lt;code>outcome_configurations&lt;/code>, a malformed
+      /// &lt;code>idempotency_key&lt;/code>, an &lt;code>idempotency_key&lt;/code>
       /// reused with a different request or an unknown &lt;code>field_mask&lt;/code> path; &lt;code>ABORTED&lt;/code> while
       /// a first attempt with the same &lt;code>idempotency_key&lt;/code> is still running.&lt;/p>
       /// </summary>
@@ -809,7 +817,8 @@ namespace Ondewo.Vtsi {
       /// &lt;p>Errors: &lt;code>NOT_FOUND&lt;/code> if the project does not exist; &lt;code>ALREADY_EXISTS&lt;/code> if
       /// the &lt;code>display_name&lt;/code> is used in the project; &lt;code>INVALID_ARGUMENT&lt;/code> for a malformed
       /// &lt;code>vtsi_project_name&lt;/code>, an output-only field that was set, an out-of-range value, an invalid
-      /// &lt;code>calling_window&lt;/code>, a malformed &lt;code>idempotency_key&lt;/code>, an &lt;code>idempotency_key&lt;/code>
+      /// &lt;code>calling_window&lt;/code> or &lt;code>outcome_configurations&lt;/code>, a malformed
+      /// &lt;code>idempotency_key&lt;/code>, an &lt;code>idempotency_key&lt;/code>
       /// reused with a different request or an unknown &lt;code>field_mask&lt;/code> path; &lt;code>ABORTED&lt;/code> while
       /// a first attempt with the same &lt;code>idempotency_key&lt;/code> is still running.&lt;/p>
       /// </summary>
@@ -889,7 +898,8 @@ namespace Ondewo.Vtsi {
       /// &lt;p>Updates the fields named in &lt;code>update_mask&lt;/code>: &lt;code>display_name&lt;/code>,
       /// &lt;code>max_parallel_calls&lt;/code>, &lt;code>max_attempts&lt;/code>, &lt;code>retry_delay&lt;/code>,
       /// &lt;code>campaign_common_services_config&lt;/code>, &lt;code>campaign_sip_caller_config&lt;/code> and
-      /// &lt;code>calling_window&lt;/code> (each also by a nested sub-path). Allowed in every state. A changed
+      /// &lt;code>calling_window&lt;/code> (each also by a nested sub-path), and &lt;code>outcome_configurations&lt;/code> (the
+      /// whole list only). Allowed in every state. A changed
       /// &lt;code>calling_window&lt;/code> applies from the next dispatch decision (within about one second); it never
       /// ends a running call. Lowering &lt;code>max_parallel_calls&lt;/code>
       /// never ends a running call: the campaign starts no new call until fewer than the new maximum are
@@ -900,8 +910,9 @@ namespace Ondewo.Vtsi {
       /// &lt;p>Emits &lt;code>VTSI_EVENT_CAMPAIGN_UPDATED&lt;/code> (attribute &lt;code>updated_fields&lt;/code>) and, when
       /// &lt;code>max_parallel_calls&lt;/code> changed, &lt;code>VTSI_EVENT_CAMPAIGN_MAX_PARALLEL_CALLS_CHANGED&lt;/code>.&lt;/p>
       /// &lt;p>Errors: &lt;code>NOT_FOUND&lt;/code>; &lt;code>INVALID_ARGUMENT&lt;/code> for an empty mask, an unknown,
-      /// output-only or immutable path, an out-of-range value, an invalid &lt;code>calling_window&lt;/code> or an
-      /// unknown &lt;code>field_mask&lt;/code> path; &lt;code>ALREADY_EXISTS&lt;/code> for a
+      /// output-only or immutable path, a path below &lt;code>outcome_configurations&lt;/code>, an out-of-range value,
+      /// an invalid &lt;code>calling_window&lt;/code> or &lt;code>outcome_configurations&lt;/code>, or an unknown
+      /// &lt;code>field_mask&lt;/code> path; &lt;code>ALREADY_EXISTS&lt;/code> for a
       /// &lt;code>display_name&lt;/code> used by another campaign of the project; &lt;code>ABORTED&lt;/code> when a concurrent
       /// update of the same campaign won (nothing was written; retry).&lt;/p>
       /// </summary>
@@ -919,7 +930,8 @@ namespace Ondewo.Vtsi {
       /// &lt;p>Updates the fields named in &lt;code>update_mask&lt;/code>: &lt;code>display_name&lt;/code>,
       /// &lt;code>max_parallel_calls&lt;/code>, &lt;code>max_attempts&lt;/code>, &lt;code>retry_delay&lt;/code>,
       /// &lt;code>campaign_common_services_config&lt;/code>, &lt;code>campaign_sip_caller_config&lt;/code> and
-      /// &lt;code>calling_window&lt;/code> (each also by a nested sub-path). Allowed in every state. A changed
+      /// &lt;code>calling_window&lt;/code> (each also by a nested sub-path), and &lt;code>outcome_configurations&lt;/code> (the
+      /// whole list only). Allowed in every state. A changed
       /// &lt;code>calling_window&lt;/code> applies from the next dispatch decision (within about one second); it never
       /// ends a running call. Lowering &lt;code>max_parallel_calls&lt;/code>
       /// never ends a running call: the campaign starts no new call until fewer than the new maximum are
@@ -930,8 +942,9 @@ namespace Ondewo.Vtsi {
       /// &lt;p>Emits &lt;code>VTSI_EVENT_CAMPAIGN_UPDATED&lt;/code> (attribute &lt;code>updated_fields&lt;/code>) and, when
       /// &lt;code>max_parallel_calls&lt;/code> changed, &lt;code>VTSI_EVENT_CAMPAIGN_MAX_PARALLEL_CALLS_CHANGED&lt;/code>.&lt;/p>
       /// &lt;p>Errors: &lt;code>NOT_FOUND&lt;/code>; &lt;code>INVALID_ARGUMENT&lt;/code> for an empty mask, an unknown,
-      /// output-only or immutable path, an out-of-range value, an invalid &lt;code>calling_window&lt;/code> or an
-      /// unknown &lt;code>field_mask&lt;/code> path; &lt;code>ALREADY_EXISTS&lt;/code> for a
+      /// output-only or immutable path, a path below &lt;code>outcome_configurations&lt;/code>, an out-of-range value,
+      /// an invalid &lt;code>calling_window&lt;/code> or &lt;code>outcome_configurations&lt;/code>, or an unknown
+      /// &lt;code>field_mask&lt;/code> path; &lt;code>ALREADY_EXISTS&lt;/code> for a
       /// &lt;code>display_name&lt;/code> used by another campaign of the project; &lt;code>ABORTED&lt;/code> when a concurrent
       /// update of the same campaign won (nothing was written; retry).&lt;/p>
       /// </summary>
@@ -947,7 +960,8 @@ namespace Ondewo.Vtsi {
       /// &lt;p>Updates the fields named in &lt;code>update_mask&lt;/code>: &lt;code>display_name&lt;/code>,
       /// &lt;code>max_parallel_calls&lt;/code>, &lt;code>max_attempts&lt;/code>, &lt;code>retry_delay&lt;/code>,
       /// &lt;code>campaign_common_services_config&lt;/code>, &lt;code>campaign_sip_caller_config&lt;/code> and
-      /// &lt;code>calling_window&lt;/code> (each also by a nested sub-path). Allowed in every state. A changed
+      /// &lt;code>calling_window&lt;/code> (each also by a nested sub-path), and &lt;code>outcome_configurations&lt;/code> (the
+      /// whole list only). Allowed in every state. A changed
       /// &lt;code>calling_window&lt;/code> applies from the next dispatch decision (within about one second); it never
       /// ends a running call. Lowering &lt;code>max_parallel_calls&lt;/code>
       /// never ends a running call: the campaign starts no new call until fewer than the new maximum are
@@ -958,8 +972,9 @@ namespace Ondewo.Vtsi {
       /// &lt;p>Emits &lt;code>VTSI_EVENT_CAMPAIGN_UPDATED&lt;/code> (attribute &lt;code>updated_fields&lt;/code>) and, when
       /// &lt;code>max_parallel_calls&lt;/code> changed, &lt;code>VTSI_EVENT_CAMPAIGN_MAX_PARALLEL_CALLS_CHANGED&lt;/code>.&lt;/p>
       /// &lt;p>Errors: &lt;code>NOT_FOUND&lt;/code>; &lt;code>INVALID_ARGUMENT&lt;/code> for an empty mask, an unknown,
-      /// output-only or immutable path, an out-of-range value, an invalid &lt;code>calling_window&lt;/code> or an
-      /// unknown &lt;code>field_mask&lt;/code> path; &lt;code>ALREADY_EXISTS&lt;/code> for a
+      /// output-only or immutable path, a path below &lt;code>outcome_configurations&lt;/code>, an out-of-range value,
+      /// an invalid &lt;code>calling_window&lt;/code> or &lt;code>outcome_configurations&lt;/code>, or an unknown
+      /// &lt;code>field_mask&lt;/code> path; &lt;code>ALREADY_EXISTS&lt;/code> for a
       /// &lt;code>display_name&lt;/code> used by another campaign of the project; &lt;code>ABORTED&lt;/code> when a concurrent
       /// update of the same campaign won (nothing was written; retry).&lt;/p>
       /// </summary>
@@ -977,7 +992,8 @@ namespace Ondewo.Vtsi {
       /// &lt;p>Updates the fields named in &lt;code>update_mask&lt;/code>: &lt;code>display_name&lt;/code>,
       /// &lt;code>max_parallel_calls&lt;/code>, &lt;code>max_attempts&lt;/code>, &lt;code>retry_delay&lt;/code>,
       /// &lt;code>campaign_common_services_config&lt;/code>, &lt;code>campaign_sip_caller_config&lt;/code> and
-      /// &lt;code>calling_window&lt;/code> (each also by a nested sub-path). Allowed in every state. A changed
+      /// &lt;code>calling_window&lt;/code> (each also by a nested sub-path), and &lt;code>outcome_configurations&lt;/code> (the
+      /// whole list only). Allowed in every state. A changed
       /// &lt;code>calling_window&lt;/code> applies from the next dispatch decision (within about one second); it never
       /// ends a running call. Lowering &lt;code>max_parallel_calls&lt;/code>
       /// never ends a running call: the campaign starts no new call until fewer than the new maximum are
@@ -988,8 +1004,9 @@ namespace Ondewo.Vtsi {
       /// &lt;p>Emits &lt;code>VTSI_EVENT_CAMPAIGN_UPDATED&lt;/code> (attribute &lt;code>updated_fields&lt;/code>) and, when
       /// &lt;code>max_parallel_calls&lt;/code> changed, &lt;code>VTSI_EVENT_CAMPAIGN_MAX_PARALLEL_CALLS_CHANGED&lt;/code>.&lt;/p>
       /// &lt;p>Errors: &lt;code>NOT_FOUND&lt;/code>; &lt;code>INVALID_ARGUMENT&lt;/code> for an empty mask, an unknown,
-      /// output-only or immutable path, an out-of-range value, an invalid &lt;code>calling_window&lt;/code> or an
-      /// unknown &lt;code>field_mask&lt;/code> path; &lt;code>ALREADY_EXISTS&lt;/code> for a
+      /// output-only or immutable path, a path below &lt;code>outcome_configurations&lt;/code>, an out-of-range value,
+      /// an invalid &lt;code>calling_window&lt;/code> or &lt;code>outcome_configurations&lt;/code>, or an unknown
+      /// &lt;code>field_mask&lt;/code> path; &lt;code>ALREADY_EXISTS&lt;/code> for a
       /// &lt;code>display_name&lt;/code> used by another campaign of the project; &lt;code>ABORTED&lt;/code> when a concurrent
       /// update of the same campaign won (nothing was written; retry).&lt;/p>
       /// </summary>
@@ -1136,8 +1153,9 @@ namespace Ondewo.Vtsi {
       /// <summary>
       /// &lt;p>Lists the campaigns of a project, filtered, ordered by &lt;code>ListCampaignsRequest.order_by&lt;/code>
       /// (newest first by default) and paged, each with its
-      /// statistics. &lt;code>campaign_callers&lt;/code> and &lt;code>campaign_callers_truncated&lt;/code> are left empty
-      /// unless &lt;code>field_mask&lt;/code> names them, and a page that carries them holds at most 20 campaigns (see
+      /// statistics. &lt;code>campaign_callers&lt;/code>, &lt;code>campaign_callers_truncated&lt;/code> and
+      /// &lt;code>outcome_configurations&lt;/code> are left empty unless &lt;code>field_mask&lt;/code> names them, and a page
+      /// that carries the callers holds at most 20 campaigns (see
       /// &lt;code>ListCampaignsRequest.field_mask&lt;/code>).&lt;/p>
       /// &lt;p>Errors: &lt;code>NOT_FOUND&lt;/code> if the project does not exist; &lt;code>INVALID_ARGUMENT&lt;/code>
       /// for a malformed &lt;code>vtsi_project_name&lt;/code>, a negative &lt;code>page_size&lt;/code>, a foreign
@@ -1158,8 +1176,9 @@ namespace Ondewo.Vtsi {
       /// <summary>
       /// &lt;p>Lists the campaigns of a project, filtered, ordered by &lt;code>ListCampaignsRequest.order_by&lt;/code>
       /// (newest first by default) and paged, each with its
-      /// statistics. &lt;code>campaign_callers&lt;/code> and &lt;code>campaign_callers_truncated&lt;/code> are left empty
-      /// unless &lt;code>field_mask&lt;/code> names them, and a page that carries them holds at most 20 campaigns (see
+      /// statistics. &lt;code>campaign_callers&lt;/code>, &lt;code>campaign_callers_truncated&lt;/code> and
+      /// &lt;code>outcome_configurations&lt;/code> are left empty unless &lt;code>field_mask&lt;/code> names them, and a page
+      /// that carries the callers holds at most 20 campaigns (see
       /// &lt;code>ListCampaignsRequest.field_mask&lt;/code>).&lt;/p>
       /// &lt;p>Errors: &lt;code>NOT_FOUND&lt;/code> if the project does not exist; &lt;code>INVALID_ARGUMENT&lt;/code>
       /// for a malformed &lt;code>vtsi_project_name&lt;/code>, a negative &lt;code>page_size&lt;/code>, a foreign
@@ -1178,8 +1197,9 @@ namespace Ondewo.Vtsi {
       /// <summary>
       /// &lt;p>Lists the campaigns of a project, filtered, ordered by &lt;code>ListCampaignsRequest.order_by&lt;/code>
       /// (newest first by default) and paged, each with its
-      /// statistics. &lt;code>campaign_callers&lt;/code> and &lt;code>campaign_callers_truncated&lt;/code> are left empty
-      /// unless &lt;code>field_mask&lt;/code> names them, and a page that carries them holds at most 20 campaigns (see
+      /// statistics. &lt;code>campaign_callers&lt;/code>, &lt;code>campaign_callers_truncated&lt;/code> and
+      /// &lt;code>outcome_configurations&lt;/code> are left empty unless &lt;code>field_mask&lt;/code> names them, and a page
+      /// that carries the callers holds at most 20 campaigns (see
       /// &lt;code>ListCampaignsRequest.field_mask&lt;/code>).&lt;/p>
       /// &lt;p>Errors: &lt;code>NOT_FOUND&lt;/code> if the project does not exist; &lt;code>INVALID_ARGUMENT&lt;/code>
       /// for a malformed &lt;code>vtsi_project_name&lt;/code>, a negative &lt;code>page_size&lt;/code>, a foreign
@@ -1200,8 +1220,9 @@ namespace Ondewo.Vtsi {
       /// <summary>
       /// &lt;p>Lists the campaigns of a project, filtered, ordered by &lt;code>ListCampaignsRequest.order_by&lt;/code>
       /// (newest first by default) and paged, each with its
-      /// statistics. &lt;code>campaign_callers&lt;/code> and &lt;code>campaign_callers_truncated&lt;/code> are left empty
-      /// unless &lt;code>field_mask&lt;/code> names them, and a page that carries them holds at most 20 campaigns (see
+      /// statistics. &lt;code>campaign_callers&lt;/code>, &lt;code>campaign_callers_truncated&lt;/code> and
+      /// &lt;code>outcome_configurations&lt;/code> are left empty unless &lt;code>field_mask&lt;/code> names them, and a page
+      /// that carries the callers holds at most 20 campaigns (see
       /// &lt;code>ListCampaignsRequest.field_mask&lt;/code>).&lt;/p>
       /// &lt;p>Errors: &lt;code>NOT_FOUND&lt;/code> if the project does not exist; &lt;code>INVALID_ARGUMENT&lt;/code>
       /// for a malformed &lt;code>vtsi_project_name&lt;/code>, a negative &lt;code>page_size&lt;/code>, a foreign
@@ -2168,7 +2189,8 @@ namespace Ondewo.Vtsi {
       /// stored credentials of its call defaults are preserved without ever being returned to the client (a
       /// Get-then-Create round trip would copy the REDACTED defaults). Copied: &lt;code>max_parallel_calls&lt;/code>,
       /// &lt;code>max_attempts&lt;/code>, &lt;code>retry_delay&lt;/code>, &lt;code>campaign_common_services_config&lt;/code>,
-      /// &lt;code>campaign_sip_caller_config&lt;/code> and &lt;code>calling_window&lt;/code>. Not copied: the state (the
+      /// &lt;code>campaign_sip_caller_config&lt;/code>, &lt;code>calling_window&lt;/code> and
+      /// &lt;code>outcome_configurations&lt;/code>. Not copied: the state (the
       /// clone is &lt;code>CAMPAIGN_STATE_CREATED&lt;/code>), statistics, callers and every other output-only
       /// field.&lt;/p>
       /// &lt;p>With &lt;code>include_calls&lt;/code>, the source&amp;apos;s calls whose state is in &lt;code>call_states&lt;/code>
@@ -2209,7 +2231,8 @@ namespace Ondewo.Vtsi {
       /// stored credentials of its call defaults are preserved without ever being returned to the client (a
       /// Get-then-Create round trip would copy the REDACTED defaults). Copied: &lt;code>max_parallel_calls&lt;/code>,
       /// &lt;code>max_attempts&lt;/code>, &lt;code>retry_delay&lt;/code>, &lt;code>campaign_common_services_config&lt;/code>,
-      /// &lt;code>campaign_sip_caller_config&lt;/code> and &lt;code>calling_window&lt;/code>. Not copied: the state (the
+      /// &lt;code>campaign_sip_caller_config&lt;/code>, &lt;code>calling_window&lt;/code> and
+      /// &lt;code>outcome_configurations&lt;/code>. Not copied: the state (the
       /// clone is &lt;code>CAMPAIGN_STATE_CREATED&lt;/code>), statistics, callers and every other output-only
       /// field.&lt;/p>
       /// &lt;p>With &lt;code>include_calls&lt;/code>, the source&amp;apos;s calls whose state is in &lt;code>call_states&lt;/code>
@@ -2248,7 +2271,8 @@ namespace Ondewo.Vtsi {
       /// stored credentials of its call defaults are preserved without ever being returned to the client (a
       /// Get-then-Create round trip would copy the REDACTED defaults). Copied: &lt;code>max_parallel_calls&lt;/code>,
       /// &lt;code>max_attempts&lt;/code>, &lt;code>retry_delay&lt;/code>, &lt;code>campaign_common_services_config&lt;/code>,
-      /// &lt;code>campaign_sip_caller_config&lt;/code> and &lt;code>calling_window&lt;/code>. Not copied: the state (the
+      /// &lt;code>campaign_sip_caller_config&lt;/code>, &lt;code>calling_window&lt;/code> and
+      /// &lt;code>outcome_configurations&lt;/code>. Not copied: the state (the
       /// clone is &lt;code>CAMPAIGN_STATE_CREATED&lt;/code>), statistics, callers and every other output-only
       /// field.&lt;/p>
       /// &lt;p>With &lt;code>include_calls&lt;/code>, the source&amp;apos;s calls whose state is in &lt;code>call_states&lt;/code>
@@ -2289,7 +2313,8 @@ namespace Ondewo.Vtsi {
       /// stored credentials of its call defaults are preserved without ever being returned to the client (a
       /// Get-then-Create round trip would copy the REDACTED defaults). Copied: &lt;code>max_parallel_calls&lt;/code>,
       /// &lt;code>max_attempts&lt;/code>, &lt;code>retry_delay&lt;/code>, &lt;code>campaign_common_services_config&lt;/code>,
-      /// &lt;code>campaign_sip_caller_config&lt;/code> and &lt;code>calling_window&lt;/code>. Not copied: the state (the
+      /// &lt;code>campaign_sip_caller_config&lt;/code>, &lt;code>calling_window&lt;/code> and
+      /// &lt;code>outcome_configurations&lt;/code>. Not copied: the state (the
       /// clone is &lt;code>CAMPAIGN_STATE_CREATED&lt;/code>), statistics, callers and every other output-only
       /// field.&lt;/p>
       /// &lt;p>With &lt;code>include_calls&lt;/code>, the source&amp;apos;s calls whose state is in &lt;code>call_states&lt;/code>

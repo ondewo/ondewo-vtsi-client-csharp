@@ -28,7 +28,7 @@ namespace Ondewo.Vtsi {
             "b29nbGUvcHJvdG9idWYvZHVyYXRpb24ucHJvdG8aIGdvb2dsZS9wcm90b2J1",
             "Zi9maWVsZF9tYXNrLnByb3RvGh9nb29nbGUvcHJvdG9idWYvdGltZXN0YW1w",
             "LnByb3RvGhRvbmRld28vc2lwL3NpcC5wcm90bxoeb25kZXdvL3Z0c2kvY2Fs",
-            "bF9jb25maWdzLnByb3RvIvoGCghDYW1wYWlnbhIMCgRuYW1lGAEgASgJEhMK",
+            "bF9jb25maWdzLnByb3RvIsUHCghDYW1wYWlnbhIMCgRuYW1lGAEgASgJEhMK",
             "C2NhbXBhaWduX2lkGAIgASgJEhkKEXZ0c2lfcHJvamVjdF9uYW1lGAMgASgJ",
             "EhQKDGRpc3BsYXlfbmFtZRgEIAEoCRIaChJtYXhfcGFyYWxsZWxfY2FsbHMY",
             "BSABKAUSFAoMbWF4X2F0dGVtcHRzGAYgASgFEi4KC3JldHJ5X2RlbGF5GAcg",
@@ -48,237 +48,268 @@ namespace Ondewo.Vtsi {
             "bl9jYWxsZXJzGBQgAygJEiIKGmNhbXBhaWduX2NhbGxlcnNfdHJ1bmNhdGVk",
             "GBUgASgIEjoKDmNhbGxpbmdfd2luZG93GBYgASgLMiIub25kZXdvLnZ0c2ku",
             "Q2FtcGFpZ25DYWxsaW5nV2luZG93Eh4KFm91dHNpZGVfY2FsbGluZ193aW5k",
-            "b3cYFyABKAgikAEKFUNhbXBhaWduQ2FsbGluZ1dpbmRvdxIRCgl0aW1lX3pv",
-            "bmUYASABKAkSLQoFc2xvdHMYAiADKAsyHi5vbmRld28udnRzaS5DYWxsaW5n",
-            "V2luZG93U2xvdBI1ChFuZXh0X3dpbmRvd19zdGFydBgDIAEoCzIaLmdvb2ds",
-            "ZS5wcm90b2J1Zi5UaW1lc3RhbXAidwoRQ2FsbGluZ1dpbmRvd1Nsb3QSOAoL",
-            "ZGF5X29mX3dlZWsYASABKA4yIy5vbmRld28udnRzaS5DYWxsaW5nV2luZG93",
-            "RGF5T2ZXZWVrEhQKDHN0YXJ0X21pbnV0ZRgCIAEoBRISCgplbmRfbWludXRl",
-            "GAMgASgFIvgCChJDYW1wYWlnblN0YXRpc3RpY3MSFQoNY2FtcGFpZ25fbmFt",
-            "ZRgBIAEoCRINCgV0b3RhbBgCIAEoBRITCgtub3Rfc3RhcnRlZBgDIAEoBRIT",
-            "Cgtpbl9wcm9ncmVzcxgEIAEoBRIVCg1yZXRyeV9wZW5kaW5nGAUgASgFEhEK",
-            "CWNvbXBsZXRlZBgGIAEoBRIOCgZmYWlsZWQYByABKAUSEQoJY2FuY2VsbGVk",
-            "GAggASgFEhYKDnRvdGFsX2F0dGVtcHRzGAkgASgFEhgKEHByb2dyZXNzX3Bl",
-            "cmNlbnQYCiABKAISGQoRc2NoZWR1bGVkX25vdF9kdWUYCyABKAUSFQoNY2Fs",
-            "bHNfcmV0cmllZBgMIAEoBRI9ChphdmVyYWdlX2Nvbm5lY3RlZF9kdXJhdGlv",
-            "bhgNIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbhIiChphbnN3ZXJp",
-            "bmdfbWFjaGluZV9kZXRlY3RlZBgOIAEoBSLfAgoTQ2FtcGFpZ25DYWxsQXR0",
-            "ZW1wdBIWCg5hdHRlbXB0X251bWJlchgBIAEoBRITCgtjYWxsZXJfbmFtZRgC",
-            "IAEoCRIRCgljYWxsX25hbWUYAyABKAkSLgoKc3RhcnRfdGltZRgEIAEoCzIa",
-            "Lmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASLAoIZW5kX3RpbWUYBSABKAsy",
-            "Gi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEjgKB291dGNvbWUYBiABKA4y",
-            "Jy5vbmRld28udnRzaS5DYW1wYWlnbkNhbGxBdHRlbXB0T3V0Y29tZRI5Cg9z",
-            "aXBfc3RhdHVzX3R5cGUYByABKA4yIC5vbmRld28uc2lwLlNpcFN0YXR1cy5T",
-            "dGF0dXNUeXBlEh4KFnNpcF9zdGF0dXNfZGVzY3JpcHRpb24YCCABKAkSFQoN",
-            "ZXJyb3JfbWVzc2FnZRgJIAEoCSLABgoMQ2FtcGFpZ25DYWxsEgwKBG5hbWUY",
-            "ASABKAkSFQoNY2FtcGFpZ25fbmFtZRgCIAEoCRIQCghwb3NpdGlvbhgDIAEo",
-            "BRItCgVzdGF0ZRgEIAEoDjIeLm9uZGV3by52dHNpLkNhbXBhaWduQ2FsbFN0",
-            "YXRlEhQKDHBob25lX251bWJlchgFIAEoCRIvCgZzb3VyY2UYBiABKA4yHy5v",
-            "bmRld28udnRzaS5DYW1wYWlnbkNhbGxTb3VyY2USHQoVc2NoZWR1bGVkX2Nh",
-            "bGxlcl9uYW1lGAcgASgJEjIKDnNjaGVkdWxlZF90aW1lGAggASgLMhouZ29v",
-            "Z2xlLnByb3RvYnVmLlRpbWVzdGFtcBIQCghhdHRlbXB0cxgJIAEoBRIUCgxt",
-            "YXhfYXR0ZW1wdHMYCiABKAUSEwoLY2FsbGVyX25hbWUYCyABKAkSEQoJY2Fs",
-            "bF9uYW1lGAwgASgJEjkKD3NpcF9zdGF0dXNfdHlwZRgNIAEoDjIgLm9uZGV3",
-            "by5zaXAuU2lwU3RhdHVzLlN0YXR1c1R5cGUSHgoWc2lwX3N0YXR1c19kZXNj",
-            "cmlwdGlvbhgOIAEoCRISCgpsYXN0X2Vycm9yGA8gASgJEjUKEW5leHRfYXR0",
-            "ZW1wdF90aW1lGBAgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcBI2",
-            "ChJmaXJzdF9hdHRlbXB0X3RpbWUYESABKAsyGi5nb29nbGUucHJvdG9idWYu",
-            "VGltZXN0YW1wEjUKEWxhc3RfYXR0ZW1wdF90aW1lGBIgASgLMhouZ29vZ2xl",
-            "LnByb3RvYnVmLlRpbWVzdGFtcBIvCgtmaW5pc2hfdGltZRgTIAEoCzIaLmdv",
-            "b2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASLgoKY3JlYXRlZF9hdBgUIAEoCzIa",
-            "Lmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASLwoLbW9kaWZpZWRfYXQYFSAB",
-            "KAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEjkKD2F0dGVtcHRfaGlz",
-            "dG9yeRgWIAMoCzIgLm9uZGV3by52dHNpLkNhbXBhaWduQ2FsbEF0dGVtcHQi",
-            "2gEKEkNhbXBhaWduQXNzaWdubWVudBIXCg1jYW1wYWlnbl9uYW1lGAEgASgJ",
-            "SAASLQoMbmV3X2NhbXBhaWduGAIgASgLMhUub25kZXdvLnZ0c2kuQ2FtcGFp",
-            "Z25IABIWCgxkaXNwbGF5X25hbWUYBSABKAlIABIyCgpzdGFydF9tb2RlGAMg",
-            "ASgOMh4ub25kZXdvLnZ0c2kuQ2FtcGFpZ25TdGFydE1vZGVCEwoRY2FtcGFp",
-            "Z25fc2VsZWN0b3JKBAgEEAVSFWNhbXBhaWduX2Rpc3BsYXlfbmFtZSKkAQoV",
-            "Q3JlYXRlQ2FtcGFpZ25SZXF1ZXN0EhkKEXZ0c2lfcHJvamVjdF9uYW1lGAEg",
-            "ASgJEicKCGNhbXBhaWduGAIgASgLMhUub25kZXdvLnZ0c2kuQ2FtcGFpZ24S",
-            "LgoKZmllbGRfbWFzaxgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1h",
-            "c2sSFwoPaWRlbXBvdGVuY3lfa2V5GAQgASgJIpkBChJHZXRDYW1wYWlnblJl",
-            "cXVlc3QSDgoEbmFtZRgBIAEoCUgAEhYKDGRpc3BsYXlfbmFtZRgDIAEoCUgA",
-            "EhkKEXZ0c2lfcHJvamVjdF9uYW1lGAQgASgJEi4KCmZpZWxkX21hc2sYBSAB",
-            "KAsyGi5nb29nbGUucHJvdG9idWYuRmllbGRNYXNrQgoKCGNhbXBhaWduSgQI",
-            "AhADIqEBChVVcGRhdGVDYW1wYWlnblJlcXVlc3QSJwoIY2FtcGFpZ24YASAB",
-            "KAsyFS5vbmRld28udnRzaS5DYW1wYWlnbhIvCgt1cGRhdGVfbWFzaxgCIAEo",
-            "CzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2sSLgoKZmllbGRfbWFzaxgD",
-            "IAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2siqwEKFURlbGV0ZUNh",
-            "bXBhaWduUmVxdWVzdBIOCgRuYW1lGAEgASgJSAASFgoMZGlzcGxheV9uYW1l",
-            "GAMgASgJSAASGQoRdnRzaV9wcm9qZWN0X25hbWUYBCABKAkSLgoKZmllbGRf",
-            "bWFzaxgFIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2sSDQoFZm9y",
-            "Y2UYBiABKAhCCgoIY2FtcGFpZ25KBAgCEAMidQoWRGVsZXRlQ2FtcGFpZ25S",
-            "ZXNwb25zZRIMCgRuYW1lGAEgASgJEiMKG2RlbGV0ZWRfY2FtcGFpZ25fY2Fs",
-            "bF9jb3VudBgCIAEoBRIoCiBjYW5jZWxsZWRfc2NoZWR1bGVkX2NhbGxlcl9j",
-            "b3VudBgDIAEoBSKgAgoOQ2FtcGFpZ25GaWx0ZXISKgoGc3RhdGVzGAEgAygO",
-            "Mhoub25kZXdvLnZ0c2kuQ2FtcGFpZ25TdGF0ZRIdChVkaXNwbGF5X25hbWVf",
-            "Y29udGFpbnMYAiABKAkSFAoMZGlzcGxheV9uYW1lGAMgASgJEjEKDWNyZWF0",
-            "ZWRfYWZ0ZXIYBCABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEjIK",
-            "DmNyZWF0ZWRfYmVmb3JlGAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVz",
-            "dGFtcBISCgpjcmVhdGVkX2J5GAYgASgJEjIKDm1vZGlmaWVkX3NpbmNlGAcg",
-            "ASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcCL5AQoUTGlzdENhbXBh",
-            "aWduc1JlcXVlc3QSGQoRdnRzaV9wcm9qZWN0X25hbWUYASABKAkSKwoGZmls",
-            "dGVyGAIgASgLMhsub25kZXdvLnZ0c2kuQ2FtcGFpZ25GaWx0ZXISEQoJcGFn",
-            "ZV9zaXplGAMgASgFEhcKCnBhZ2VfdG9rZW4YBCABKAlIAIgBARIuCgpmaWVs",
-            "ZF9tYXNrGAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFzaxIuCghv",
-            "cmRlcl9ieRgGIAEoDjIcLm9uZGV3by52dHNpLkNhbXBhaWduT3JkZXJCeUIN",
-            "CgtfcGFnZV90b2tlbiJaChVMaXN0Q2FtcGFpZ25zUmVzcG9uc2USKAoJY2Ft",
-            "cGFpZ25zGAEgAygLMhUub25kZXdvLnZ0c2kuQ2FtcGFpZ24SFwoPbmV4dF9w",
-            "YWdlX3Rva2VuGAIgASgJInMKHEdldENhbXBhaWduU3RhdGlzdGljc1JlcXVl",
+            "b3cYFyABKAgSSQoWb3V0Y29tZV9jb25maWd1cmF0aW9ucxgYIAMoCzIpLm9u",
+            "ZGV3by52dHNpLkNhbXBhaWduT3V0Y29tZUNvbmZpZ3VyYXRpb24ikAEKFUNh",
+            "bXBhaWduQ2FsbGluZ1dpbmRvdxIRCgl0aW1lX3pvbmUYASABKAkSLQoFc2xv",
+            "dHMYAiADKAsyHi5vbmRld28udnRzaS5DYWxsaW5nV2luZG93U2xvdBI1ChFu",
+            "ZXh0X3dpbmRvd19zdGFydBgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1l",
+            "c3RhbXAidwoRQ2FsbGluZ1dpbmRvd1Nsb3QSOAoLZGF5X29mX3dlZWsYASAB",
+            "KA4yIy5vbmRld28udnRzaS5DYWxsaW5nV2luZG93RGF5T2ZXZWVrEhQKDHN0",
+            "YXJ0X21pbnV0ZRgCIAEoBRISCgplbmRfbWludXRlGAMgASgFIskDChxDYW1w",
+            "YWlnbk91dGNvbWVDb25maWd1cmF0aW9uEhQKDGRpc3BsYXlfbmFtZRgBIAEo",
+            "CRI8CgthZ2dyZWdhdGlvbhgCIAEoDjInLm9uZGV3by52dHNpLkNhbXBhaWdu",
+            "T3V0Y29tZUFnZ3JlZ2F0aW9uEj8KEHNwZWNpZmljX2ludGVudHMYAyABKAsy",
+            "Iy5vbmRld28udnRzaS5DYW1wYWlnbk91dGNvbWVJbnRlbnRzSAASPQoQcmVn",
+            "ZXhfdXNlcl9pbnB1dBgEIAEoCzIhLm9uZGV3by52dHNpLkNhbXBhaWduT3V0",
+            "Y29tZVJlZ2V4SAASPQoQcmVnZXhfYm90X2Fuc3dlchgFIAEoCzIhLm9uZGV3",
+            "by52dHNpLkNhbXBhaWduT3V0Y29tZVJlZ2V4SAASTQoXbWF0Y2hlZF9wYXJh",
+            "bWV0ZXJfdmFsdWUYBiABKAsyKi5vbmRld28udnRzaS5DYW1wYWlnbk91dGNv",
+            "bWVQYXJhbWV0ZXJWYWx1ZUgAEj8KDGxsbV9hbmFseXNpcxgHIAEoCzInLm9u",
+            "ZGV3by52dHNpLkNhbXBhaWduT3V0Y29tZUxsbUFuYWx5c2lzSABCBgoEcnVs",
+            "ZSJNChZDYW1wYWlnbk91dGNvbWVJbnRlbnRzEjMKB2ludGVudHMYASADKAsy",
+            "Ii5vbmRld28udnRzaS5DYW1wYWlnbk91dGNvbWVJbnRlbnQiOwoVQ2FtcGFp",
+            "Z25PdXRjb21lSW50ZW50EgwKBG5hbWUYASABKAkSFAoMZGlzcGxheV9uYW1l",
+            "GAIgASgJIicKFENhbXBhaWduT3V0Y29tZVJlZ2V4Eg8KB3BhdHRlcm4YASAB",
+            "KAkiZgodQ2FtcGFpZ25PdXRjb21lUGFyYW1ldGVyVmFsdWUSFAoMY29udGV4",
+            "dF9uYW1lGAEgASgJEhYKDnBhcmFtZXRlcl9uYW1lGAIgASgJEhcKD3BhcmFt",
+            "ZXRlcl92YWx1ZRgDIAEoCSJLChpDYW1wYWlnbk91dGNvbWVMbG1BbmFseXNp",
+            "cxIZChFjY2FpX3NlcnZpY2VfbmFtZRgBIAEoCRISCgpsbG1fcHJvbXB0GAIg",
+            "ASgJIvgCChJDYW1wYWlnblN0YXRpc3RpY3MSFQoNY2FtcGFpZ25fbmFtZRgB",
+            "IAEoCRINCgV0b3RhbBgCIAEoBRITCgtub3Rfc3RhcnRlZBgDIAEoBRITCgtp",
+            "bl9wcm9ncmVzcxgEIAEoBRIVCg1yZXRyeV9wZW5kaW5nGAUgASgFEhEKCWNv",
+            "bXBsZXRlZBgGIAEoBRIOCgZmYWlsZWQYByABKAUSEQoJY2FuY2VsbGVkGAgg",
+            "ASgFEhYKDnRvdGFsX2F0dGVtcHRzGAkgASgFEhgKEHByb2dyZXNzX3BlcmNl",
+            "bnQYCiABKAISGQoRc2NoZWR1bGVkX25vdF9kdWUYCyABKAUSFQoNY2FsbHNf",
+            "cmV0cmllZBgMIAEoBRI9ChphdmVyYWdlX2Nvbm5lY3RlZF9kdXJhdGlvbhgN",
+            "IAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbhIiChphbnN3ZXJpbmdf",
+            "bWFjaGluZV9kZXRlY3RlZBgOIAEoBSLfAgoTQ2FtcGFpZ25DYWxsQXR0ZW1w",
+            "dBIWCg5hdHRlbXB0X251bWJlchgBIAEoBRITCgtjYWxsZXJfbmFtZRgCIAEo",
+            "CRIRCgljYWxsX25hbWUYAyABKAkSLgoKc3RhcnRfdGltZRgEIAEoCzIaLmdv",
+            "b2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASLAoIZW5kX3RpbWUYBSABKAsyGi5n",
+            "b29nbGUucHJvdG9idWYuVGltZXN0YW1wEjgKB291dGNvbWUYBiABKA4yJy5v",
+            "bmRld28udnRzaS5DYW1wYWlnbkNhbGxBdHRlbXB0T3V0Y29tZRI5Cg9zaXBf",
+            "c3RhdHVzX3R5cGUYByABKA4yIC5vbmRld28uc2lwLlNpcFN0YXR1cy5TdGF0",
+            "dXNUeXBlEh4KFnNpcF9zdGF0dXNfZGVzY3JpcHRpb24YCCABKAkSFQoNZXJy",
+            "b3JfbWVzc2FnZRgJIAEoCSLABgoMQ2FtcGFpZ25DYWxsEgwKBG5hbWUYASAB",
+            "KAkSFQoNY2FtcGFpZ25fbmFtZRgCIAEoCRIQCghwb3NpdGlvbhgDIAEoBRIt",
+            "CgVzdGF0ZRgEIAEoDjIeLm9uZGV3by52dHNpLkNhbXBhaWduQ2FsbFN0YXRl",
+            "EhQKDHBob25lX251bWJlchgFIAEoCRIvCgZzb3VyY2UYBiABKA4yHy5vbmRl",
+            "d28udnRzaS5DYW1wYWlnbkNhbGxTb3VyY2USHQoVc2NoZWR1bGVkX2NhbGxl",
+            "cl9uYW1lGAcgASgJEjIKDnNjaGVkdWxlZF90aW1lGAggASgLMhouZ29vZ2xl",
+            "LnByb3RvYnVmLlRpbWVzdGFtcBIQCghhdHRlbXB0cxgJIAEoBRIUCgxtYXhf",
+            "YXR0ZW1wdHMYCiABKAUSEwoLY2FsbGVyX25hbWUYCyABKAkSEQoJY2FsbF9u",
+            "YW1lGAwgASgJEjkKD3NpcF9zdGF0dXNfdHlwZRgNIAEoDjIgLm9uZGV3by5z",
+            "aXAuU2lwU3RhdHVzLlN0YXR1c1R5cGUSHgoWc2lwX3N0YXR1c19kZXNjcmlw",
+            "dGlvbhgOIAEoCRISCgpsYXN0X2Vycm9yGA8gASgJEjUKEW5leHRfYXR0ZW1w",
+            "dF90aW1lGBAgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcBI2ChJm",
+            "aXJzdF9hdHRlbXB0X3RpbWUYESABKAsyGi5nb29nbGUucHJvdG9idWYuVGlt",
+            "ZXN0YW1wEjUKEWxhc3RfYXR0ZW1wdF90aW1lGBIgASgLMhouZ29vZ2xlLnBy",
+            "b3RvYnVmLlRpbWVzdGFtcBIvCgtmaW5pc2hfdGltZRgTIAEoCzIaLmdvb2ds",
+            "ZS5wcm90b2J1Zi5UaW1lc3RhbXASLgoKY3JlYXRlZF9hdBgUIAEoCzIaLmdv",
+            "b2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASLwoLbW9kaWZpZWRfYXQYFSABKAsy",
+            "Gi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEjkKD2F0dGVtcHRfaGlzdG9y",
+            "eRgWIAMoCzIgLm9uZGV3by52dHNpLkNhbXBhaWduQ2FsbEF0dGVtcHQi2gEK",
+            "EkNhbXBhaWduQXNzaWdubWVudBIXCg1jYW1wYWlnbl9uYW1lGAEgASgJSAAS",
+            "LQoMbmV3X2NhbXBhaWduGAIgASgLMhUub25kZXdvLnZ0c2kuQ2FtcGFpZ25I",
+            "ABIWCgxkaXNwbGF5X25hbWUYBSABKAlIABIyCgpzdGFydF9tb2RlGAMgASgO",
+            "Mh4ub25kZXdvLnZ0c2kuQ2FtcGFpZ25TdGFydE1vZGVCEwoRY2FtcGFpZ25f",
+            "c2VsZWN0b3JKBAgEEAVSFWNhbXBhaWduX2Rpc3BsYXlfbmFtZSKkAQoVQ3Jl",
+            "YXRlQ2FtcGFpZ25SZXF1ZXN0EhkKEXZ0c2lfcHJvamVjdF9uYW1lGAEgASgJ",
+            "EicKCGNhbXBhaWduGAIgASgLMhUub25kZXdvLnZ0c2kuQ2FtcGFpZ24SLgoK",
+            "ZmllbGRfbWFzaxgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2sS",
+            "FwoPaWRlbXBvdGVuY3lfa2V5GAQgASgJIpkBChJHZXRDYW1wYWlnblJlcXVl",
             "c3QSDgoEbmFtZRgBIAEoCUgAEhYKDGRpc3BsYXlfbmFtZRgDIAEoCUgAEhkK",
-            "EXZ0c2lfcHJvamVjdF9uYW1lGAQgASgJQgoKCGNhbXBhaWduSgQIAhADIvQE",
-            "ChhMaXN0Q2FtcGFpZ25DYWxsc1JlcXVlc3QSFwoNY2FtcGFpZ25fbmFtZRgB",
-            "IAEoCUgAEhYKDGRpc3BsYXlfbmFtZRgIIAEoCUgAEhkKEXZ0c2lfcHJvamVj",
-            "dF9uYW1lGAkgASgJEi4KBnN0YXRlcxgCIAMoDjIeLm9uZGV3by52dHNpLkNh",
-            "bXBhaWduQ2FsbFN0YXRlEhQKDHBob25lX251bWJlchgDIAEoCRIRCglwYWdl",
-            "X3NpemUYBCABKAUSFwoKcGFnZV90b2tlbhgFIAEoCUgBiAEBEhgKEGluY2x1",
-            "ZGVfYXR0ZW1wdHMYBiABKAgSLgoKZmllbGRfbWFzaxgKIAEoCzIaLmdvb2ds",
-            "ZS5wcm90b2J1Zi5GaWVsZE1hc2sSFQoNcGhvbmVfbnVtYmVycxgLIAMoCRIw",
-            "Cgdzb3VyY2VzGAwgAygOMh8ub25kZXdvLnZ0c2kuQ2FtcGFpZ25DYWxsU291",
-            "cmNlEjMKD2ZpbmlzaF90aW1lX21pbhgNIAEoCzIaLmdvb2dsZS5wcm90b2J1",
-            "Zi5UaW1lc3RhbXASMwoPZmluaXNoX3RpbWVfbWF4GA4gASgLMhouZ29vZ2xl",
-            "LnByb3RvYnVmLlRpbWVzdGFtcBIyCg5tb2RpZmllZF9zaW5jZRgPIAEoCzIa",
-            "Lmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASFAoMbWluX2F0dGVtcHRzGBAg",
-            "ASgFEhsKE2NhbXBhaWduX2NhbGxfbmFtZXMYESADKAlCCgoIY2FtcGFpZ25C",
-            "DQoLX3BhZ2VfdG9rZW5KBAgHEAhSFWNhbXBhaWduX2Rpc3BsYXlfbmFtZSJn",
-            "ChlMaXN0Q2FtcGFpZ25DYWxsc1Jlc3BvbnNlEjEKDmNhbXBhaWduX2NhbGxz",
-            "GAEgAygLMhkub25kZXdvLnZ0c2kuQ2FtcGFpZ25DYWxsEhcKD25leHRfcGFn",
-            "ZV90b2tlbhgCIAEoCSKbAQoUU3RhcnRDYW1wYWlnblJlcXVlc3QSDgoEbmFt",
+            "EXZ0c2lfcHJvamVjdF9uYW1lGAQgASgJEi4KCmZpZWxkX21hc2sYBSABKAsy",
+            "Gi5nb29nbGUucHJvdG9idWYuRmllbGRNYXNrQgoKCGNhbXBhaWduSgQIAhAD",
+            "IqEBChVVcGRhdGVDYW1wYWlnblJlcXVlc3QSJwoIY2FtcGFpZ24YASABKAsy",
+            "FS5vbmRld28udnRzaS5DYW1wYWlnbhIvCgt1cGRhdGVfbWFzaxgCIAEoCzIa",
+            "Lmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2sSLgoKZmllbGRfbWFzaxgDIAEo",
+            "CzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2siqwEKFURlbGV0ZUNhbXBh",
+            "aWduUmVxdWVzdBIOCgRuYW1lGAEgASgJSAASFgoMZGlzcGxheV9uYW1lGAMg",
+            "ASgJSAASGQoRdnRzaV9wcm9qZWN0X25hbWUYBCABKAkSLgoKZmllbGRfbWFz",
+            "axgFIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2sSDQoFZm9yY2UY",
+            "BiABKAhCCgoIY2FtcGFpZ25KBAgCEAMidQoWRGVsZXRlQ2FtcGFpZ25SZXNw",
+            "b25zZRIMCgRuYW1lGAEgASgJEiMKG2RlbGV0ZWRfY2FtcGFpZ25fY2FsbF9j",
+            "b3VudBgCIAEoBRIoCiBjYW5jZWxsZWRfc2NoZWR1bGVkX2NhbGxlcl9jb3Vu",
+            "dBgDIAEoBSKgAgoOQ2FtcGFpZ25GaWx0ZXISKgoGc3RhdGVzGAEgAygOMhou",
+            "b25kZXdvLnZ0c2kuQ2FtcGFpZ25TdGF0ZRIdChVkaXNwbGF5X25hbWVfY29u",
+            "dGFpbnMYAiABKAkSFAoMZGlzcGxheV9uYW1lGAMgASgJEjEKDWNyZWF0ZWRf",
+            "YWZ0ZXIYBCABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEjIKDmNy",
+            "ZWF0ZWRfYmVmb3JlGAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFt",
+            "cBISCgpjcmVhdGVkX2J5GAYgASgJEjIKDm1vZGlmaWVkX3NpbmNlGAcgASgL",
+            "MhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcCL5AQoUTGlzdENhbXBhaWdu",
+            "c1JlcXVlc3QSGQoRdnRzaV9wcm9qZWN0X25hbWUYASABKAkSKwoGZmlsdGVy",
+            "GAIgASgLMhsub25kZXdvLnZ0c2kuQ2FtcGFpZ25GaWx0ZXISEQoJcGFnZV9z",
+            "aXplGAMgASgFEhcKCnBhZ2VfdG9rZW4YBCABKAlIAIgBARIuCgpmaWVsZF9t",
+            "YXNrGAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFzaxIuCghvcmRl",
+            "cl9ieRgGIAEoDjIcLm9uZGV3by52dHNpLkNhbXBhaWduT3JkZXJCeUINCgtf",
+            "cGFnZV90b2tlbiJaChVMaXN0Q2FtcGFpZ25zUmVzcG9uc2USKAoJY2FtcGFp",
+            "Z25zGAEgAygLMhUub25kZXdvLnZ0c2kuQ2FtcGFpZ24SFwoPbmV4dF9wYWdl",
+            "X3Rva2VuGAIgASgJInMKHEdldENhbXBhaWduU3RhdGlzdGljc1JlcXVlc3QS",
+            "DgoEbmFtZRgBIAEoCUgAEhYKDGRpc3BsYXlfbmFtZRgDIAEoCUgAEhkKEXZ0",
+            "c2lfcHJvamVjdF9uYW1lGAQgASgJQgoKCGNhbXBhaWduSgQIAhADIvQEChhM",
+            "aXN0Q2FtcGFpZ25DYWxsc1JlcXVlc3QSFwoNY2FtcGFpZ25fbmFtZRgBIAEo",
+            "CUgAEhYKDGRpc3BsYXlfbmFtZRgIIAEoCUgAEhkKEXZ0c2lfcHJvamVjdF9u",
+            "YW1lGAkgASgJEi4KBnN0YXRlcxgCIAMoDjIeLm9uZGV3by52dHNpLkNhbXBh",
+            "aWduQ2FsbFN0YXRlEhQKDHBob25lX251bWJlchgDIAEoCRIRCglwYWdlX3Np",
+            "emUYBCABKAUSFwoKcGFnZV90b2tlbhgFIAEoCUgBiAEBEhgKEGluY2x1ZGVf",
+            "YXR0ZW1wdHMYBiABKAgSLgoKZmllbGRfbWFzaxgKIAEoCzIaLmdvb2dsZS5w",
+            "cm90b2J1Zi5GaWVsZE1hc2sSFQoNcGhvbmVfbnVtYmVycxgLIAMoCRIwCgdz",
+            "b3VyY2VzGAwgAygOMh8ub25kZXdvLnZ0c2kuQ2FtcGFpZ25DYWxsU291cmNl",
+            "EjMKD2ZpbmlzaF90aW1lX21pbhgNIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5U",
+            "aW1lc3RhbXASMwoPZmluaXNoX3RpbWVfbWF4GA4gASgLMhouZ29vZ2xlLnBy",
+            "b3RvYnVmLlRpbWVzdGFtcBIyCg5tb2RpZmllZF9zaW5jZRgPIAEoCzIaLmdv",
+            "b2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASFAoMbWluX2F0dGVtcHRzGBAgASgF",
+            "EhsKE2NhbXBhaWduX2NhbGxfbmFtZXMYESADKAlCCgoIY2FtcGFpZ25CDQoL",
+            "X3BhZ2VfdG9rZW5KBAgHEAhSFWNhbXBhaWduX2Rpc3BsYXlfbmFtZSJnChlM",
+            "aXN0Q2FtcGFpZ25DYWxsc1Jlc3BvbnNlEjEKDmNhbXBhaWduX2NhbGxzGAEg",
+            "AygLMhkub25kZXdvLnZ0c2kuQ2FtcGFpZ25DYWxsEhcKD25leHRfcGFnZV90",
+            "b2tlbhgCIAEoCSKbAQoUU3RhcnRDYW1wYWlnblJlcXVlc3QSDgoEbmFtZRgB",
+            "IAEoCUgAEhYKDGRpc3BsYXlfbmFtZRgDIAEoCUgAEhkKEXZ0c2lfcHJvamVj",
+            "dF9uYW1lGAQgASgJEi4KCmZpZWxkX21hc2sYBSABKAsyGi5nb29nbGUucHJv",
+            "dG9idWYuRmllbGRNYXNrQgoKCGNhbXBhaWduSgQIAhADIpoBChNTdG9wQ2Ft",
+            "cGFpZ25SZXF1ZXN0Eg4KBG5hbWUYASABKAlIABIWCgxkaXNwbGF5X25hbWUY",
+            "AyABKAlIABIZChF2dHNpX3Byb2plY3RfbmFtZRgEIAEoCRIuCgpmaWVsZF9t",
+            "YXNrGAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFza0IKCghjYW1w",
+            "YWlnbkoECAIQAyKeAQoXSGFyZFN0b3BDYW1wYWlnblJlcXVlc3QSDgoEbmFt",
             "ZRgBIAEoCUgAEhYKDGRpc3BsYXlfbmFtZRgDIAEoCUgAEhkKEXZ0c2lfcHJv",
             "amVjdF9uYW1lGAQgASgJEi4KCmZpZWxkX21hc2sYBSABKAsyGi5nb29nbGUu",
-            "cHJvdG9idWYuRmllbGRNYXNrQgoKCGNhbXBhaWduSgQIAhADIpoBChNTdG9w",
-            "Q2FtcGFpZ25SZXF1ZXN0Eg4KBG5hbWUYASABKAlIABIWCgxkaXNwbGF5X25h",
-            "bWUYAyABKAlIABIZChF2dHNpX3Byb2plY3RfbmFtZRgEIAEoCRIuCgpmaWVs",
-            "ZF9tYXNrGAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFza0IKCghj",
-            "YW1wYWlnbkoECAIQAyKeAQoXSGFyZFN0b3BDYW1wYWlnblJlcXVlc3QSDgoE",
-            "bmFtZRgBIAEoCUgAEhYKDGRpc3BsYXlfbmFtZRgDIAEoCUgAEhkKEXZ0c2lf",
-            "cHJvamVjdF9uYW1lGAQgASgJEi4KCmZpZWxkX21hc2sYBSABKAsyGi5nb29n",
-            "bGUucHJvdG9idWYuRmllbGRNYXNrQgoKCGNhbXBhaWduSgQIAhADIpwBChVS",
-            "ZXN1bWVDYW1wYWlnblJlcXVlc3QSDgoEbmFtZRgBIAEoCUgAEhYKDGRpc3Bs",
-            "YXlfbmFtZRgDIAEoCUgAEhkKEXZ0c2lfcHJvamVjdF9uYW1lGAQgASgJEi4K",
-            "CmZpZWxkX21hc2sYBSABKAsyGi5nb29nbGUucHJvdG9idWYuRmllbGRNYXNr",
-            "QgoKCGNhbXBhaWduSgQIAhADIrMBChtTdHJlYW1DYW1wYWlnblN0YXR1c1Jl",
-            "cXVlc3QSGQoRdnRzaV9wcm9qZWN0X25hbWUYASABKAkSFgoOY2FtcGFpZ25f",
-            "bmFtZXMYAiADKAkSHgoWY2FtcGFpZ25fZGlzcGxheV9uYW1lcxgEIAMoCRIV",
-            "Cg1pbmNsdWRlX2NhbGxzGAMgASgIEioKBnN0YXRlcxgFIAMoDjIaLm9uZGV3",
-            "by52dHNpLkNhbXBhaWduU3RhdGUi+AEKHFN0cmVhbUNhbXBhaWduU3RhdHVz",
-            "UmVzcG9uc2USKAoJY2FtcGFpZ25zGAEgAygLMhUub25kZXdvLnZ0c2kuQ2Ft",
-            "cGFpZ24SMQoOY2FtcGFpZ25fY2FsbHMYAiADKAsyGS5vbmRld28udnRzaS5D",
-            "YW1wYWlnbkNhbGwSHgoWZGVsZXRlZF9jYW1wYWlnbl9uYW1lcxgDIAMoCRIQ",
-            "CghzbmFwc2hvdBgEIAEoCBISCgplbmRfcmVhc29uGAUgASgJEjUKD2VuZF9y",
-            "ZWFzb25fdHlwZRgGIAEoDjIcLm9uZGV3by52dHNpLlN0cmVhbUVuZFJlYXNv",
-            "biJwChZHZXRDYW1wYWlnbkNhbGxSZXF1ZXN0EgwKBG5hbWUYASABKAkSGAoQ",
-            "aW5jbHVkZV9hdHRlbXB0cxgCIAEoCBIuCgpmaWVsZF9tYXNrGAMgASgLMhou",
-            "Z29vZ2xlLnByb3RvYnVmLkZpZWxkTWFzayJwChNDYW1wYWlnbkNhbGxSZWZ1",
-            "c2FsEhoKEmNhbXBhaWduX2NhbGxfbmFtZRgBIAEoCRItCgVzdGF0ZRgCIAEo",
-            "DjIeLm9uZGV3by52dHNpLkNhbXBhaWduQ2FsbFN0YXRlEg4KBnJlYXNvbhgD",
-            "IAEoCSK4AQoaQ2FuY2VsQ2FtcGFpZ25DYWxsc1JlcXVlc3QSDgoEbmFtZRgB",
-            "IAEoCUgAEhYKDGRpc3BsYXlfbmFtZRgCIAEoCUgAEhkKEXZ0c2lfcHJvamVj",
-            "dF9uYW1lGAMgASgJEhsKE2NhbXBhaWduX2NhbGxfbmFtZXMYBCADKAkSLgoG",
-            "c3RhdGVzGAUgAygOMh4ub25kZXdvLnZ0c2kuQ2FtcGFpZ25DYWxsU3RhdGVC",
-            "CgoIY2FtcGFpZ24ipwEKG0NhbmNlbENhbXBhaWduQ2FsbHNSZXNwb25zZRIV",
-            "Cg1jYW1wYWlnbl9uYW1lGAEgASgJEiUKHWNhbmNlbGxlZF9jYW1wYWlnbl9j",
-            "YWxsX25hbWVzGAIgAygJEjEKB3JlZnVzZWQYAyADKAsyIC5vbmRld28udnRz",
-            "aS5DYW1wYWlnbkNhbGxSZWZ1c2FsEhcKD3JlbWFpbmluZ19jb3VudBgEIAEo",
-            "BSKEAgoZUmV0cnlDYW1wYWlnbkNhbGxzUmVxdWVzdBIOCgRuYW1lGAEgASgJ",
-            "SAASFgoMZGlzcGxheV9uYW1lGAIgASgJSAASGQoRdnRzaV9wcm9qZWN0X25h",
-            "bWUYAyABKAkSGwoTY2FtcGFpZ25fY2FsbF9uYW1lcxgEIAMoCRIuCgZzdGF0",
-            "ZXMYBSADKA4yHi5vbmRld28udnRzaS5DYW1wYWlnbkNhbGxTdGF0ZRIbChNh",
-            "ZGRpdGlvbmFsX2F0dGVtcHRzGAYgASgFEi4KCm5vdF9iZWZvcmUYByABKAsy",
-            "Gi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgoKCGNhbXBhaWduItkBChpS",
-            "ZXRyeUNhbXBhaWduQ2FsbHNSZXNwb25zZRIVCg1jYW1wYWlnbl9uYW1lGAEg",
-            "ASgJEiQKHHJlcXVldWVkX2NhbXBhaWduX2NhbGxfbmFtZXMYAiADKAkSMQoH",
-            "cmVmdXNlZBgDIAMoCzIgLm9uZGV3by52dHNpLkNhbXBhaWduQ2FsbFJlZnVz",
-            "YWwSFwoPcmVtYWluaW5nX2NvdW50GAQgASgFEjIKDmNhbXBhaWduX3N0YXRl",
-            "GAUgASgOMhoub25kZXdvLnZ0c2kuQ2FtcGFpZ25TdGF0ZSKgAgoUQ2xvbmVD",
-            "YW1wYWlnblJlcXVlc3QSFQoLc291cmNlX25hbWUYASABKAlIABIdChNzb3Vy",
-            "Y2VfZGlzcGxheV9uYW1lGAIgASgJSAASGQoRdnRzaV9wcm9qZWN0X25hbWUY",
-            "AyABKAkSGAoQbmV3X2Rpc3BsYXlfbmFtZRgEIAEoCRIVCg1pbmNsdWRlX2Nh",
-            "bGxzGAUgASgIEjMKC2NhbGxfc3RhdGVzGAYgAygOMh4ub25kZXdvLnZ0c2ku",
-            "Q2FtcGFpZ25DYWxsU3RhdGUSLgoKZmllbGRfbWFzaxgHIAEoCzIaLmdvb2ds",
-            "ZS5wcm90b2J1Zi5GaWVsZE1hc2sSFwoPaWRlbXBvdGVuY3lfa2V5GAggASgJ",
-            "QggKBnNvdXJjZSqBAgoNQ2FtcGFpZ25TdGF0ZRIeChpDQU1QQUlHTl9TVEFU",
-            "RV9VTlNQRUNJRklFRBAAEhoKFkNBTVBBSUdOX1NUQVRFX0NSRUFURUQQARIa",
-            "ChZDQU1QQUlHTl9TVEFURV9SVU5OSU5HEAISGwoXQ0FNUEFJR05fU1RBVEVf",
-            "U1RPUFBJTkcQAxIaChZDQU1QQUlHTl9TVEFURV9TVE9QUEVEEAQSIAocQ0FN",
-            "UEFJR05fU1RBVEVfSEFSRF9TVE9QUElORxAFEh8KG0NBTVBBSUdOX1NUQVRF",
-            "X0hBUkRfU1RPUFBFRBAGEhwKGENBTVBBSUdOX1NUQVRFX0NPTVBMRVRFRBAH",
-            "KrQCChFDYW1wYWlnbkNhbGxTdGF0ZRIjCh9DQU1QQUlHTl9DQUxMX1NUQVRF",
-            "X1VOU1BFQ0lGSUVEEAASIwofQ0FNUEFJR05fQ0FMTF9TVEFURV9OT1RfU1RB",
-            "UlRFRBABEiMKH0NBTVBBSUdOX0NBTExfU1RBVEVfRElTUEFUQ0hJTkcQAhIj",
-            "Ch9DQU1QQUlHTl9DQUxMX1NUQVRFX0lOX1BST0dSRVNTEAMSJQohQ0FNUEFJ",
-            "R05fQ0FMTF9TVEFURV9SRVRSWV9QRU5ESU5HEAQSIQodQ0FNUEFJR05fQ0FM",
-            "TF9TVEFURV9DT01QTEVURUQQBRIeChpDQU1QQUlHTl9DQUxMX1NUQVRFX0ZB",
-            "SUxFRBAGEiEKHUNBTVBBSUdOX0NBTExfU1RBVEVfQ0FOQ0VMTEVEEAcqfQoR",
-            "Q2FtcGFpZ25TdGFydE1vZGUSIwofQ0FNUEFJR05fU1RBUlRfTU9ERV9VTlNQ",
-            "RUNJRklFRBAAEh0KGUNBTVBBSUdOX1NUQVJUX01PREVfU1RBUlQQARIkCiBD",
-            "QU1QQUlHTl9TVEFSVF9NT0RFX0RPX05PVF9TVEFSVBACKoYBChJDYW1wYWln",
-            "bkNhbGxTb3VyY2USJAogQ0FNUEFJR05fQ0FMTF9TT1VSQ0VfVU5TUEVDSUZJ",
-            "RUQQABIfChtDQU1QQUlHTl9DQUxMX1NPVVJDRV9DQUxMRVIQARIpCiVDQU1Q",
-            "QUlHTl9DQUxMX1NPVVJDRV9TQ0hFRFVMRURfQ0FMTEVSEAIq/gEKGkNhbXBh",
-            "aWduQ2FsbEF0dGVtcHRPdXRjb21lEi0KKUNBTVBBSUdOX0NBTExfQVRURU1Q",
-            "VF9PVVRDT01FX1VOU1BFQ0lGSUVEEAASLQopQ0FNUEFJR05fQ0FMTF9BVFRF",
-            "TVBUX09VVENPTUVfSU5fUFJPR1JFU1MQARIrCidDQU1QQUlHTl9DQUxMX0FU",
-            "VEVNUFRfT1VUQ09NRV9DT01QTEVURUQQAhIoCiRDQU1QQUlHTl9DQUxMX0FU",
-            "VEVNUFRfT1VUQ09NRV9GQUlMRUQQAxIrCidDQU1QQUlHTl9DQUxMX0FUVEVN",
-            "UFRfT1VUQ09NRV9DQU5DRUxMRUQQBCrdAgoWQ2FsbGluZ1dpbmRvd0RheU9m",
-            "V2VlaxIqCiZDQUxMSU5HX1dJTkRPV19EQVlfT0ZfV0VFS19VTlNQRUNJRklF",
-            "RBAAEiUKIUNBTExJTkdfV0lORE9XX0RBWV9PRl9XRUVLX01PTkRBWRABEiYK",
-            "IkNBTExJTkdfV0lORE9XX0RBWV9PRl9XRUVLX1RVRVNEQVkQAhIoCiRDQUxM",
-            "SU5HX1dJTkRPV19EQVlfT0ZfV0VFS19XRURORVNEQVkQAxInCiNDQUxMSU5H",
-            "X1dJTkRPV19EQVlfT0ZfV0VFS19USFVSU0RBWRAEEiUKIUNBTExJTkdfV0lO",
-            "RE9XX0RBWV9PRl9XRUVLX0ZSSURBWRAFEicKI0NBTExJTkdfV0lORE9XX0RB",
-            "WV9PRl9XRUVLX1NBVFVSREFZEAYSJQohQ0FMTElOR19XSU5ET1dfREFZX09G",
-            "X1dFRUtfU1VOREFZEAcqqwEKD0NhbXBhaWduT3JkZXJCeRIhCh1DQU1QQUlH",
-            "Tl9PUkRFUl9CWV9VTlNQRUNJRklFRBAAEiUKIUNBTVBBSUdOX09SREVSX0JZ",
-            "X0NSRUFURURfQVRfREVTQxABEiYKIkNBTVBBSUdOX09SREVSX0JZX01PRElG",
-            "SUVEX0FUX0RFU0MQAhImCiJDQU1QQUlHTl9PUkRFUl9CWV9ESVNQTEFZX05B",
-            "TUVfQVNDEAMqpgIKD1N0cmVhbUVuZFJlYXNvbhIhCh1TVFJFQU1fRU5EX1JF",
-            "QVNPTl9VTlNQRUNJRklFRBAAEiIKHlNUUkVBTV9FTkRfUkVBU09OX01BWF9E",
-            "VVJBVElPThABEiUKIVNUUkVBTV9FTkRfUkVBU09OX0NMSUVOVF9UT09fU0xP",
-            "VxACEioKJlNUUkVBTV9FTkRfUkVBU09OX1NVQlNDUklQVElPTl9ERUxFVEVE",
-            "EAMSKwonU1RSRUFNX0VORF9SRUFTT05fU1VCU0NSSVBUSU9OX0RJU0FCTEVE",
-            "EAQSJQohU1RSRUFNX0VORF9SRUFTT05fUFJPSkVDVF9ERUxFVEVEEAUSJQoh",
-            "U1RSRUFNX0VORF9SRUFTT05fU0VSVkVSX1NIVVRET1dOEAYy+AoKCUNhbXBh",
-            "aWducxJLCg5DcmVhdGVDYW1wYWlnbhIiLm9uZGV3by52dHNpLkNyZWF0ZUNh",
-            "bXBhaWduUmVxdWVzdBoVLm9uZGV3by52dHNpLkNhbXBhaWduEkUKC0dldENh",
-            "bXBhaWduEh8ub25kZXdvLnZ0c2kuR2V0Q2FtcGFpZ25SZXF1ZXN0GhUub25k",
-            "ZXdvLnZ0c2kuQ2FtcGFpZ24SSwoOVXBkYXRlQ2FtcGFpZ24SIi5vbmRld28u",
-            "dnRzaS5VcGRhdGVDYW1wYWlnblJlcXVlc3QaFS5vbmRld28udnRzaS5DYW1w",
-            "YWlnbhJZCg5EZWxldGVDYW1wYWlnbhIiLm9uZGV3by52dHNpLkRlbGV0ZUNh",
-            "bXBhaWduUmVxdWVzdBojLm9uZGV3by52dHNpLkRlbGV0ZUNhbXBhaWduUmVz",
-            "cG9uc2USVgoNTGlzdENhbXBhaWducxIhLm9uZGV3by52dHNpLkxpc3RDYW1w",
-            "YWlnbnNSZXF1ZXN0GiIub25kZXdvLnZ0c2kuTGlzdENhbXBhaWduc1Jlc3Bv",
-            "bnNlEmMKFUdldENhbXBhaWduU3RhdGlzdGljcxIpLm9uZGV3by52dHNpLkdl",
-            "dENhbXBhaWduU3RhdGlzdGljc1JlcXVlc3QaHy5vbmRld28udnRzaS5DYW1w",
-            "YWlnblN0YXRpc3RpY3MSYgoRTGlzdENhbXBhaWduQ2FsbHMSJS5vbmRld28u",
-            "dnRzaS5MaXN0Q2FtcGFpZ25DYWxsc1JlcXVlc3QaJi5vbmRld28udnRzaS5M",
-            "aXN0Q2FtcGFpZ25DYWxsc1Jlc3BvbnNlEkkKDVN0YXJ0Q2FtcGFpZ24SIS5v",
-            "bmRld28udnRzaS5TdGFydENhbXBhaWduUmVxdWVzdBoVLm9uZGV3by52dHNp",
-            "LkNhbXBhaWduEkcKDFN0b3BDYW1wYWlnbhIgLm9uZGV3by52dHNpLlN0b3BD",
-            "YW1wYWlnblJlcXVlc3QaFS5vbmRld28udnRzaS5DYW1wYWlnbhJPChBIYXJk",
-            "U3RvcENhbXBhaWduEiQub25kZXdvLnZ0c2kuSGFyZFN0b3BDYW1wYWlnblJl",
-            "cXVlc3QaFS5vbmRld28udnRzaS5DYW1wYWlnbhJLCg5SZXN1bWVDYW1wYWln",
-            "bhIiLm9uZGV3by52dHNpLlJlc3VtZUNhbXBhaWduUmVxdWVzdBoVLm9uZGV3",
-            "by52dHNpLkNhbXBhaWduEm0KFFN0cmVhbUNhbXBhaWduU3RhdHVzEigub25k",
-            "ZXdvLnZ0c2kuU3RyZWFtQ2FtcGFpZ25TdGF0dXNSZXF1ZXN0Gikub25kZXdv",
-            "LnZ0c2kuU3RyZWFtQ2FtcGFpZ25TdGF0dXNSZXNwb25zZTABElEKD0dldENh",
-            "bXBhaWduQ2FsbBIjLm9uZGV3by52dHNpLkdldENhbXBhaWduQ2FsbFJlcXVl",
-            "c3QaGS5vbmRld28udnRzaS5DYW1wYWlnbkNhbGwSaAoTQ2FuY2VsQ2FtcGFp",
-            "Z25DYWxscxInLm9uZGV3by52dHNpLkNhbmNlbENhbXBhaWduQ2FsbHNSZXF1",
-            "ZXN0Gigub25kZXdvLnZ0c2kuQ2FuY2VsQ2FtcGFpZ25DYWxsc1Jlc3BvbnNl",
-            "EmUKElJldHJ5Q2FtcGFpZ25DYWxscxImLm9uZGV3by52dHNpLlJldHJ5Q2Ft",
-            "cGFpZ25DYWxsc1JlcXVlc3QaJy5vbmRld28udnRzaS5SZXRyeUNhbXBhaWdu",
-            "Q2FsbHNSZXNwb25zZRJJCg1DbG9uZUNhbXBhaWduEiEub25kZXdvLnZ0c2ku",
-            "Q2xvbmVDYW1wYWlnblJlcXVlc3QaFS5vbmRld28udnRzaS5DYW1wYWlnbmIG",
-            "cHJvdG8z"));
+            "cHJvdG9idWYuRmllbGRNYXNrQgoKCGNhbXBhaWduSgQIAhADIpwBChVSZXN1",
+            "bWVDYW1wYWlnblJlcXVlc3QSDgoEbmFtZRgBIAEoCUgAEhYKDGRpc3BsYXlf",
+            "bmFtZRgDIAEoCUgAEhkKEXZ0c2lfcHJvamVjdF9uYW1lGAQgASgJEi4KCmZp",
+            "ZWxkX21hc2sYBSABKAsyGi5nb29nbGUucHJvdG9idWYuRmllbGRNYXNrQgoK",
+            "CGNhbXBhaWduSgQIAhADIrMBChtTdHJlYW1DYW1wYWlnblN0YXR1c1JlcXVl",
+            "c3QSGQoRdnRzaV9wcm9qZWN0X25hbWUYASABKAkSFgoOY2FtcGFpZ25fbmFt",
+            "ZXMYAiADKAkSHgoWY2FtcGFpZ25fZGlzcGxheV9uYW1lcxgEIAMoCRIVCg1p",
+            "bmNsdWRlX2NhbGxzGAMgASgIEioKBnN0YXRlcxgFIAMoDjIaLm9uZGV3by52",
+            "dHNpLkNhbXBhaWduU3RhdGUi+AEKHFN0cmVhbUNhbXBhaWduU3RhdHVzUmVz",
+            "cG9uc2USKAoJY2FtcGFpZ25zGAEgAygLMhUub25kZXdvLnZ0c2kuQ2FtcGFp",
+            "Z24SMQoOY2FtcGFpZ25fY2FsbHMYAiADKAsyGS5vbmRld28udnRzaS5DYW1w",
+            "YWlnbkNhbGwSHgoWZGVsZXRlZF9jYW1wYWlnbl9uYW1lcxgDIAMoCRIQCghz",
+            "bmFwc2hvdBgEIAEoCBISCgplbmRfcmVhc29uGAUgASgJEjUKD2VuZF9yZWFz",
+            "b25fdHlwZRgGIAEoDjIcLm9uZGV3by52dHNpLlN0cmVhbUVuZFJlYXNvbiJw",
+            "ChZHZXRDYW1wYWlnbkNhbGxSZXF1ZXN0EgwKBG5hbWUYASABKAkSGAoQaW5j",
+            "bHVkZV9hdHRlbXB0cxgCIAEoCBIuCgpmaWVsZF9tYXNrGAMgASgLMhouZ29v",
+            "Z2xlLnByb3RvYnVmLkZpZWxkTWFzayJwChNDYW1wYWlnbkNhbGxSZWZ1c2Fs",
+            "EhoKEmNhbXBhaWduX2NhbGxfbmFtZRgBIAEoCRItCgVzdGF0ZRgCIAEoDjIe",
+            "Lm9uZGV3by52dHNpLkNhbXBhaWduQ2FsbFN0YXRlEg4KBnJlYXNvbhgDIAEo",
+            "CSK4AQoaQ2FuY2VsQ2FtcGFpZ25DYWxsc1JlcXVlc3QSDgoEbmFtZRgBIAEo",
+            "CUgAEhYKDGRpc3BsYXlfbmFtZRgCIAEoCUgAEhkKEXZ0c2lfcHJvamVjdF9u",
+            "YW1lGAMgASgJEhsKE2NhbXBhaWduX2NhbGxfbmFtZXMYBCADKAkSLgoGc3Rh",
+            "dGVzGAUgAygOMh4ub25kZXdvLnZ0c2kuQ2FtcGFpZ25DYWxsU3RhdGVCCgoI",
+            "Y2FtcGFpZ24ipwEKG0NhbmNlbENhbXBhaWduQ2FsbHNSZXNwb25zZRIVCg1j",
+            "YW1wYWlnbl9uYW1lGAEgASgJEiUKHWNhbmNlbGxlZF9jYW1wYWlnbl9jYWxs",
+            "X25hbWVzGAIgAygJEjEKB3JlZnVzZWQYAyADKAsyIC5vbmRld28udnRzaS5D",
+            "YW1wYWlnbkNhbGxSZWZ1c2FsEhcKD3JlbWFpbmluZ19jb3VudBgEIAEoBSKE",
+            "AgoZUmV0cnlDYW1wYWlnbkNhbGxzUmVxdWVzdBIOCgRuYW1lGAEgASgJSAAS",
+            "FgoMZGlzcGxheV9uYW1lGAIgASgJSAASGQoRdnRzaV9wcm9qZWN0X25hbWUY",
+            "AyABKAkSGwoTY2FtcGFpZ25fY2FsbF9uYW1lcxgEIAMoCRIuCgZzdGF0ZXMY",
+            "BSADKA4yHi5vbmRld28udnRzaS5DYW1wYWlnbkNhbGxTdGF0ZRIbChNhZGRp",
+            "dGlvbmFsX2F0dGVtcHRzGAYgASgFEi4KCm5vdF9iZWZvcmUYByABKAsyGi5n",
+            "b29nbGUucHJvdG9idWYuVGltZXN0YW1wQgoKCGNhbXBhaWduItkBChpSZXRy",
+            "eUNhbXBhaWduQ2FsbHNSZXNwb25zZRIVCg1jYW1wYWlnbl9uYW1lGAEgASgJ",
+            "EiQKHHJlcXVldWVkX2NhbXBhaWduX2NhbGxfbmFtZXMYAiADKAkSMQoHcmVm",
+            "dXNlZBgDIAMoCzIgLm9uZGV3by52dHNpLkNhbXBhaWduQ2FsbFJlZnVzYWwS",
+            "FwoPcmVtYWluaW5nX2NvdW50GAQgASgFEjIKDmNhbXBhaWduX3N0YXRlGAUg",
+            "ASgOMhoub25kZXdvLnZ0c2kuQ2FtcGFpZ25TdGF0ZSKgAgoUQ2xvbmVDYW1w",
+            "YWlnblJlcXVlc3QSFQoLc291cmNlX25hbWUYASABKAlIABIdChNzb3VyY2Vf",
+            "ZGlzcGxheV9uYW1lGAIgASgJSAASGQoRdnRzaV9wcm9qZWN0X25hbWUYAyAB",
+            "KAkSGAoQbmV3X2Rpc3BsYXlfbmFtZRgEIAEoCRIVCg1pbmNsdWRlX2NhbGxz",
+            "GAUgASgIEjMKC2NhbGxfc3RhdGVzGAYgAygOMh4ub25kZXdvLnZ0c2kuQ2Ft",
+            "cGFpZ25DYWxsU3RhdGUSLgoKZmllbGRfbWFzaxgHIAEoCzIaLmdvb2dsZS5w",
+            "cm90b2J1Zi5GaWVsZE1hc2sSFwoPaWRlbXBvdGVuY3lfa2V5GAggASgJQggK",
+            "BnNvdXJjZSqBAgoNQ2FtcGFpZ25TdGF0ZRIeChpDQU1QQUlHTl9TVEFURV9V",
+            "TlNQRUNJRklFRBAAEhoKFkNBTVBBSUdOX1NUQVRFX0NSRUFURUQQARIaChZD",
+            "QU1QQUlHTl9TVEFURV9SVU5OSU5HEAISGwoXQ0FNUEFJR05fU1RBVEVfU1RP",
+            "UFBJTkcQAxIaChZDQU1QQUlHTl9TVEFURV9TVE9QUEVEEAQSIAocQ0FNUEFJ",
+            "R05fU1RBVEVfSEFSRF9TVE9QUElORxAFEh8KG0NBTVBBSUdOX1NUQVRFX0hB",
+            "UkRfU1RPUFBFRBAGEhwKGENBTVBBSUdOX1NUQVRFX0NPTVBMRVRFRBAHKrQC",
+            "ChFDYW1wYWlnbkNhbGxTdGF0ZRIjCh9DQU1QQUlHTl9DQUxMX1NUQVRFX1VO",
+            "U1BFQ0lGSUVEEAASIwofQ0FNUEFJR05fQ0FMTF9TVEFURV9OT1RfU1RBUlRF",
+            "RBABEiMKH0NBTVBBSUdOX0NBTExfU1RBVEVfRElTUEFUQ0hJTkcQAhIjCh9D",
+            "QU1QQUlHTl9DQUxMX1NUQVRFX0lOX1BST0dSRVNTEAMSJQohQ0FNUEFJR05f",
+            "Q0FMTF9TVEFURV9SRVRSWV9QRU5ESU5HEAQSIQodQ0FNUEFJR05fQ0FMTF9T",
+            "VEFURV9DT01QTEVURUQQBRIeChpDQU1QQUlHTl9DQUxMX1NUQVRFX0ZBSUxF",
+            "RBAGEiEKHUNBTVBBSUdOX0NBTExfU1RBVEVfQ0FOQ0VMTEVEEAcqfQoRQ2Ft",
+            "cGFpZ25TdGFydE1vZGUSIwofQ0FNUEFJR05fU1RBUlRfTU9ERV9VTlNQRUNJ",
+            "RklFRBAAEh0KGUNBTVBBSUdOX1NUQVJUX01PREVfU1RBUlQQARIkCiBDQU1Q",
+            "QUlHTl9TVEFSVF9NT0RFX0RPX05PVF9TVEFSVBACKoYBChJDYW1wYWlnbkNh",
+            "bGxTb3VyY2USJAogQ0FNUEFJR05fQ0FMTF9TT1VSQ0VfVU5TUEVDSUZJRUQQ",
+            "ABIfChtDQU1QQUlHTl9DQUxMX1NPVVJDRV9DQUxMRVIQARIpCiVDQU1QQUlH",
+            "Tl9DQUxMX1NPVVJDRV9TQ0hFRFVMRURfQ0FMTEVSEAIq/gEKGkNhbXBhaWdu",
+            "Q2FsbEF0dGVtcHRPdXRjb21lEi0KKUNBTVBBSUdOX0NBTExfQVRURU1QVF9P",
+            "VVRDT01FX1VOU1BFQ0lGSUVEEAASLQopQ0FNUEFJR05fQ0FMTF9BVFRFTVBU",
+            "X09VVENPTUVfSU5fUFJPR1JFU1MQARIrCidDQU1QQUlHTl9DQUxMX0FUVEVN",
+            "UFRfT1VUQ09NRV9DT01QTEVURUQQAhIoCiRDQU1QQUlHTl9DQUxMX0FUVEVN",
+            "UFRfT1VUQ09NRV9GQUlMRUQQAxIrCidDQU1QQUlHTl9DQUxMX0FUVEVNUFRf",
+            "T1VUQ09NRV9DQU5DRUxMRUQQBCrdAgoWQ2FsbGluZ1dpbmRvd0RheU9mV2Vl",
+            "axIqCiZDQUxMSU5HX1dJTkRPV19EQVlfT0ZfV0VFS19VTlNQRUNJRklFRBAA",
+            "EiUKIUNBTExJTkdfV0lORE9XX0RBWV9PRl9XRUVLX01PTkRBWRABEiYKIkNB",
+            "TExJTkdfV0lORE9XX0RBWV9PRl9XRUVLX1RVRVNEQVkQAhIoCiRDQUxMSU5H",
+            "X1dJTkRPV19EQVlfT0ZfV0VFS19XRURORVNEQVkQAxInCiNDQUxMSU5HX1dJ",
+            "TkRPV19EQVlfT0ZfV0VFS19USFVSU0RBWRAEEiUKIUNBTExJTkdfV0lORE9X",
+            "X0RBWV9PRl9XRUVLX0ZSSURBWRAFEicKI0NBTExJTkdfV0lORE9XX0RBWV9P",
+            "Rl9XRUVLX1NBVFVSREFZEAYSJQohQ0FMTElOR19XSU5ET1dfREFZX09GX1dF",
+            "RUtfU1VOREFZEAcqqwEKD0NhbXBhaWduT3JkZXJCeRIhCh1DQU1QQUlHTl9P",
+            "UkRFUl9CWV9VTlNQRUNJRklFRBAAEiUKIUNBTVBBSUdOX09SREVSX0JZX0NS",
+            "RUFURURfQVRfREVTQxABEiYKIkNBTVBBSUdOX09SREVSX0JZX01PRElGSUVE",
+            "X0FUX0RFU0MQAhImCiJDQU1QQUlHTl9PUkRFUl9CWV9ESVNQTEFZX05BTUVf",
+            "QVNDEAMqpgIKD1N0cmVhbUVuZFJlYXNvbhIhCh1TVFJFQU1fRU5EX1JFQVNP",
+            "Tl9VTlNQRUNJRklFRBAAEiIKHlNUUkVBTV9FTkRfUkVBU09OX01BWF9EVVJB",
+            "VElPThABEiUKIVNUUkVBTV9FTkRfUkVBU09OX0NMSUVOVF9UT09fU0xPVxAC",
+            "EioKJlNUUkVBTV9FTkRfUkVBU09OX1NVQlNDUklQVElPTl9ERUxFVEVEEAMS",
+            "KwonU1RSRUFNX0VORF9SRUFTT05fU1VCU0NSSVBUSU9OX0RJU0FCTEVEEAQS",
+            "JQohU1RSRUFNX0VORF9SRUFTT05fUFJPSkVDVF9ERUxFVEVEEAUSJQohU1RS",
+            "RUFNX0VORF9SRUFTT05fU0VSVkVSX1NIVVRET1dOEAYq6wEKGkNhbXBhaWdu",
+            "T3V0Y29tZUFnZ3JlZ2F0aW9uEiwKKENBTVBBSUdOX09VVENPTUVfQUdHUkVH",
+            "QVRJT05fVU5TUEVDSUZJRUQQABIoCiRDQU1QQUlHTl9PVVRDT01FX0FHR1JF",
+            "R0FUSU9OX0FWRVJBR0UQARInCiNDQU1QQUlHTl9PVVRDT01FX0FHR1JFR0FU",
+            "SU9OX01FRElBThACEiQKIENBTVBBSUdOX09VVENPTUVfQUdHUkVHQVRJT05f",
+            "U1VNEAMSJgoiQ0FNUEFJR05fT1VUQ09NRV9BR0dSRUdBVElPTl9DT1VOVBAE",
+            "MvgKCglDYW1wYWlnbnMSSwoOQ3JlYXRlQ2FtcGFpZ24SIi5vbmRld28udnRz",
+            "aS5DcmVhdGVDYW1wYWlnblJlcXVlc3QaFS5vbmRld28udnRzaS5DYW1wYWln",
+            "bhJFCgtHZXRDYW1wYWlnbhIfLm9uZGV3by52dHNpLkdldENhbXBhaWduUmVx",
+            "dWVzdBoVLm9uZGV3by52dHNpLkNhbXBhaWduEksKDlVwZGF0ZUNhbXBhaWdu",
+            "EiIub25kZXdvLnZ0c2kuVXBkYXRlQ2FtcGFpZ25SZXF1ZXN0GhUub25kZXdv",
+            "LnZ0c2kuQ2FtcGFpZ24SWQoORGVsZXRlQ2FtcGFpZ24SIi5vbmRld28udnRz",
+            "aS5EZWxldGVDYW1wYWlnblJlcXVlc3QaIy5vbmRld28udnRzaS5EZWxldGVD",
+            "YW1wYWlnblJlc3BvbnNlElYKDUxpc3RDYW1wYWlnbnMSIS5vbmRld28udnRz",
+            "aS5MaXN0Q2FtcGFpZ25zUmVxdWVzdBoiLm9uZGV3by52dHNpLkxpc3RDYW1w",
+            "YWlnbnNSZXNwb25zZRJjChVHZXRDYW1wYWlnblN0YXRpc3RpY3MSKS5vbmRl",
+            "d28udnRzaS5HZXRDYW1wYWlnblN0YXRpc3RpY3NSZXF1ZXN0Gh8ub25kZXdv",
+            "LnZ0c2kuQ2FtcGFpZ25TdGF0aXN0aWNzEmIKEUxpc3RDYW1wYWlnbkNhbGxz",
+            "EiUub25kZXdvLnZ0c2kuTGlzdENhbXBhaWduQ2FsbHNSZXF1ZXN0GiYub25k",
+            "ZXdvLnZ0c2kuTGlzdENhbXBhaWduQ2FsbHNSZXNwb25zZRJJCg1TdGFydENh",
+            "bXBhaWduEiEub25kZXdvLnZ0c2kuU3RhcnRDYW1wYWlnblJlcXVlc3QaFS5v",
+            "bmRld28udnRzaS5DYW1wYWlnbhJHCgxTdG9wQ2FtcGFpZ24SIC5vbmRld28u",
+            "dnRzaS5TdG9wQ2FtcGFpZ25SZXF1ZXN0GhUub25kZXdvLnZ0c2kuQ2FtcGFp",
+            "Z24STwoQSGFyZFN0b3BDYW1wYWlnbhIkLm9uZGV3by52dHNpLkhhcmRTdG9w",
+            "Q2FtcGFpZ25SZXF1ZXN0GhUub25kZXdvLnZ0c2kuQ2FtcGFpZ24SSwoOUmVz",
+            "dW1lQ2FtcGFpZ24SIi5vbmRld28udnRzaS5SZXN1bWVDYW1wYWlnblJlcXVl",
+            "c3QaFS5vbmRld28udnRzaS5DYW1wYWlnbhJtChRTdHJlYW1DYW1wYWlnblN0",
+            "YXR1cxIoLm9uZGV3by52dHNpLlN0cmVhbUNhbXBhaWduU3RhdHVzUmVxdWVz",
+            "dBopLm9uZGV3by52dHNpLlN0cmVhbUNhbXBhaWduU3RhdHVzUmVzcG9uc2Uw",
+            "ARJRCg9HZXRDYW1wYWlnbkNhbGwSIy5vbmRld28udnRzaS5HZXRDYW1wYWln",
+            "bkNhbGxSZXF1ZXN0Ghkub25kZXdvLnZ0c2kuQ2FtcGFpZ25DYWxsEmgKE0Nh",
+            "bmNlbENhbXBhaWduQ2FsbHMSJy5vbmRld28udnRzaS5DYW5jZWxDYW1wYWln",
+            "bkNhbGxzUmVxdWVzdBooLm9uZGV3by52dHNpLkNhbmNlbENhbXBhaWduQ2Fs",
+            "bHNSZXNwb25zZRJlChJSZXRyeUNhbXBhaWduQ2FsbHMSJi5vbmRld28udnRz",
+            "aS5SZXRyeUNhbXBhaWduQ2FsbHNSZXF1ZXN0Gicub25kZXdvLnZ0c2kuUmV0",
+            "cnlDYW1wYWlnbkNhbGxzUmVzcG9uc2USSQoNQ2xvbmVDYW1wYWlnbhIhLm9u",
+            "ZGV3by52dHNpLkNsb25lQ2FtcGFpZ25SZXF1ZXN0GhUub25kZXdvLnZ0c2ku",
+            "Q2FtcGFpZ25iBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Ondewo.Sip.SipReflection.Descriptor, global::Ondewo.Vtsi.CallConfigsReflection.Descriptor, },
-          new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Ondewo.Vtsi.CampaignState), typeof(global::Ondewo.Vtsi.CampaignCallState), typeof(global::Ondewo.Vtsi.CampaignStartMode), typeof(global::Ondewo.Vtsi.CampaignCallSource), typeof(global::Ondewo.Vtsi.CampaignCallAttemptOutcome), typeof(global::Ondewo.Vtsi.CallingWindowDayOfWeek), typeof(global::Ondewo.Vtsi.CampaignOrderBy), typeof(global::Ondewo.Vtsi.StreamEndReason), }, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.Vtsi.Campaign), global::Ondewo.Vtsi.Campaign.Parser, new[]{ "Name", "CampaignId", "VtsiProjectName", "DisplayName", "MaxParallelCalls", "MaxAttempts", "RetryDelay", "State", "StateReason", "Statistics", "CreatedBy", "CreatedAt", "ModifiedBy", "ModifiedAt", "StartedAt", "StoppedAt", "CompletedAt", "CampaignCommonServicesConfig", "CampaignSipCallerConfig", "CampaignCallers", "CampaignCallersTruncated", "CallingWindow", "OutsideCallingWindow" }, null, null, null, null),
+          new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Ondewo.Vtsi.CampaignState), typeof(global::Ondewo.Vtsi.CampaignCallState), typeof(global::Ondewo.Vtsi.CampaignStartMode), typeof(global::Ondewo.Vtsi.CampaignCallSource), typeof(global::Ondewo.Vtsi.CampaignCallAttemptOutcome), typeof(global::Ondewo.Vtsi.CallingWindowDayOfWeek), typeof(global::Ondewo.Vtsi.CampaignOrderBy), typeof(global::Ondewo.Vtsi.StreamEndReason), typeof(global::Ondewo.Vtsi.CampaignOutcomeAggregation), }, null, new pbr::GeneratedClrTypeInfo[] {
+            new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.Vtsi.Campaign), global::Ondewo.Vtsi.Campaign.Parser, new[]{ "Name", "CampaignId", "VtsiProjectName", "DisplayName", "MaxParallelCalls", "MaxAttempts", "RetryDelay", "State", "StateReason", "Statistics", "CreatedBy", "CreatedAt", "ModifiedBy", "ModifiedAt", "StartedAt", "StoppedAt", "CompletedAt", "CampaignCommonServicesConfig", "CampaignSipCallerConfig", "CampaignCallers", "CampaignCallersTruncated", "CallingWindow", "OutsideCallingWindow", "OutcomeConfigurations" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.Vtsi.CampaignCallingWindow), global::Ondewo.Vtsi.CampaignCallingWindow.Parser, new[]{ "TimeZone", "Slots", "NextWindowStart" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.Vtsi.CallingWindowSlot), global::Ondewo.Vtsi.CallingWindowSlot.Parser, new[]{ "DayOfWeek", "StartMinute", "EndMinute" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.Vtsi.CampaignOutcomeConfiguration), global::Ondewo.Vtsi.CampaignOutcomeConfiguration.Parser, new[]{ "DisplayName", "Aggregation", "SpecificIntents", "RegexUserInput", "RegexBotAnswer", "MatchedParameterValue", "LlmAnalysis" }, new[]{ "Rule" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.Vtsi.CampaignOutcomeIntents), global::Ondewo.Vtsi.CampaignOutcomeIntents.Parser, new[]{ "Intents" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.Vtsi.CampaignOutcomeIntent), global::Ondewo.Vtsi.CampaignOutcomeIntent.Parser, new[]{ "Name", "DisplayName" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.Vtsi.CampaignOutcomeRegex), global::Ondewo.Vtsi.CampaignOutcomeRegex.Parser, new[]{ "Pattern" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.Vtsi.CampaignOutcomeParameterValue), global::Ondewo.Vtsi.CampaignOutcomeParameterValue.Parser, new[]{ "ContextName", "ParameterName", "ParameterValue" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.Vtsi.CampaignOutcomeLlmAnalysis), global::Ondewo.Vtsi.CampaignOutcomeLlmAnalysis.Parser, new[]{ "CcaiServiceName", "LlmPrompt" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.Vtsi.CampaignStatistics), global::Ondewo.Vtsi.CampaignStatistics.Parser, new[]{ "CampaignName", "Total", "NotStarted", "InProgress", "RetryPending", "Completed", "Failed", "Cancelled", "TotalAttempts", "ProgressPercent", "ScheduledNotDue", "CallsRetried", "AverageConnectedDuration", "AnsweringMachineDetected" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.Vtsi.CampaignCallAttempt), global::Ondewo.Vtsi.CampaignCallAttempt.Parser, new[]{ "AttemptNumber", "CallerName", "CallName", "StartTime", "EndTime", "Outcome", "SipStatusType", "SipStatusDescription", "ErrorMessage" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.Vtsi.CampaignCall), global::Ondewo.Vtsi.CampaignCall.Parser, new[]{ "Name", "CampaignName", "Position", "State", "PhoneNumber", "Source", "ScheduledCallerName", "ScheduledTime", "Attempts", "MaxAttempts", "CallerName", "CallName", "SipStatusType", "SipStatusDescription", "LastError", "NextAttemptTime", "FirstAttemptTime", "LastAttemptTime", "FinishTime", "CreatedAt", "ModifiedAt", "AttemptHistory" }, null, null, null, null),
@@ -570,6 +601,32 @@ namespace Ondewo.Vtsi {
     [pbr::OriginalName("STREAM_END_REASON_SERVER_SHUTDOWN")] ServerShutdown = 6,
   }
 
+  /// <summary>
+  /// How the values of one conversation outcome (&lt;code>CampaignOutcomeConfiguration&lt;/code>) are summed up over the calls of a campaign. The server stores it and never applies it: a client that calculates the values aggregates them.
+  /// </summary>
+  public enum CampaignOutcomeAggregation {
+    /// <summary>
+    /// Not set. Refused in a stored configuration with &lt;code>INVALID_ARGUMENT&lt;/code>.
+    /// </summary>
+    [pbr::OriginalName("CAMPAIGN_OUTCOME_AGGREGATION_UNSPECIFIED")] Unspecified = 0,
+    /// <summary>
+    /// The mean of the calls&amp;apos; values.
+    /// </summary>
+    [pbr::OriginalName("CAMPAIGN_OUTCOME_AGGREGATION_AVERAGE")] Average = 1,
+    /// <summary>
+    /// The median of the calls&amp;apos; values.
+    /// </summary>
+    [pbr::OriginalName("CAMPAIGN_OUTCOME_AGGREGATION_MEDIAN")] Median = 2,
+    /// <summary>
+    /// The sum of the calls&amp;apos; values; for a 0/1 outcome, the number of calls that reached it.
+    /// </summary>
+    [pbr::OriginalName("CAMPAIGN_OUTCOME_AGGREGATION_SUM")] Sum = 3,
+    /// <summary>
+    /// The number of calls with a value: a number other than 0, or a non-empty text (an LLM analysis).
+    /// </summary>
+    [pbr::OriginalName("CAMPAIGN_OUTCOME_AGGREGATION_COUNT")] Count = 4,
+  }
+
   #endregion
 
   #region Messages
@@ -636,6 +693,7 @@ namespace Ondewo.Vtsi {
       campaignCallersTruncated_ = other.campaignCallersTruncated_;
       callingWindow_ = other.callingWindow_ != null ? other.callingWindow_.Clone() : null;
       outsideCallingWindow_ = other.outsideCallingWindow_;
+      outcomeConfigurations_ = other.outcomeConfigurations_.Clone();
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -1177,6 +1235,32 @@ namespace Ondewo.Vtsi {
       }
     }
 
+    /// <summary>Field number for the "outcome_configurations" field.</summary>
+    public const int OutcomeConfigurationsFieldNumber = 24;
+    private static readonly pb::FieldCodec<global::Ondewo.Vtsi.CampaignOutcomeConfiguration> _repeated_outcomeConfigurations_codec
+        = pb::FieldCodec.ForMessage(194, global::Ondewo.Vtsi.CampaignOutcomeConfiguration.Parser);
+    private readonly pbc::RepeatedField<global::Ondewo.Vtsi.CampaignOutcomeConfiguration> outcomeConfigurations_ = new pbc::RepeatedField<global::Ondewo.Vtsi.CampaignOutcomeConfiguration>();
+    /// <summary>
+    /// Optional. The conversation outcomes a client calculates for every call of the campaign, e.g. whether the
+    /// callee was interested, see
+    /// &lt;a href="index.html#ondewo.vtsi.CampaignOutcomeConfiguration">CampaignOutcomeConfiguration&lt;/a>. The server
+    /// stores and returns the list and never evaluates it: no outcome changes how a call is placed. Empty (the
+    /// default) means none. At most 50 outcomes, each &lt;code>display_name&lt;/code> unique in the campaign; an invalid
+    /// list is rejected with &lt;code>INVALID_ARGUMENT&lt;/code> naming the problem, e.g.
+    /// &lt;code>outcome_configurations[2].display_name&lt;/code>. Settable on &lt;code>CreateCampaign&lt;/code>,
+    /// &lt;code>CampaignAssignment.new_campaign&lt;/code> and copied by &lt;code>CloneCampaign&lt;/code>; updatable with the
+    /// &lt;code>update_mask&lt;/code> path &lt;code>outcome_configurations&lt;/code>, which replaces the whole list (an empty
+    /// list removes every outcome); a path below it is rejected. Returned by every RPC that returns a
+    /// &lt;code>Campaign&lt;/code>, except: &lt;code>ListCampaigns&lt;/code> returns it ONLY when its &lt;code>field_mask&lt;/code>
+    /// names it, and it is left empty in &lt;code>StreamCampaignStatusResponse.campaigns&lt;/code> and in the
+    /// &lt;code>campaign&lt;/code> of the &lt;code>Add*ToCampaign&lt;/code> responses (read it with &lt;code>GetCampaign&lt;/code>).
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Ondewo.Vtsi.CampaignOutcomeConfiguration> OutcomeConfigurations {
+      get { return outcomeConfigurations_; }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -1215,6 +1299,7 @@ namespace Ondewo.Vtsi {
       if (CampaignCallersTruncated != other.CampaignCallersTruncated) return false;
       if (!object.Equals(CallingWindow, other.CallingWindow)) return false;
       if (OutsideCallingWindow != other.OutsideCallingWindow) return false;
+      if(!outcomeConfigurations_.Equals(other.outcomeConfigurations_)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -1245,6 +1330,7 @@ namespace Ondewo.Vtsi {
       if (CampaignCallersTruncated != false) hash ^= CampaignCallersTruncated.GetHashCode();
       if (callingWindow_ != null) hash ^= CallingWindow.GetHashCode();
       if (OutsideCallingWindow != false) hash ^= OutsideCallingWindow.GetHashCode();
+      hash ^= outcomeConfigurations_.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -1352,6 +1438,7 @@ namespace Ondewo.Vtsi {
         output.WriteRawTag(184, 1);
         output.WriteBool(OutsideCallingWindow);
       }
+      outcomeConfigurations_.WriteTo(output, _repeated_outcomeConfigurations_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -1451,6 +1538,7 @@ namespace Ondewo.Vtsi {
         output.WriteRawTag(184, 1);
         output.WriteBool(OutsideCallingWindow);
       }
+      outcomeConfigurations_.WriteTo(ref output, _repeated_outcomeConfigurations_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -1528,6 +1616,7 @@ namespace Ondewo.Vtsi {
       if (OutsideCallingWindow != false) {
         size += 2 + 1;
       }
+      size += outcomeConfigurations_.CalculateSize(_repeated_outcomeConfigurations_codec);
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -1637,6 +1726,7 @@ namespace Ondewo.Vtsi {
       if (other.OutsideCallingWindow != false) {
         OutsideCallingWindow = other.OutsideCallingWindow;
       }
+      outcomeConfigurations_.Add(other.outcomeConfigurations_);
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -1778,6 +1868,10 @@ namespace Ondewo.Vtsi {
             OutsideCallingWindow = input.ReadBool();
             break;
           }
+          case 194: {
+            outcomeConfigurations_.AddEntriesFrom(input, _repeated_outcomeConfigurations_codec);
+            break;
+          }
         }
       }
     #endif
@@ -1917,6 +2011,10 @@ namespace Ondewo.Vtsi {
           }
           case 184: {
             OutsideCallingWindow = input.ReadBool();
+            break;
+          }
+          case 194: {
+            outcomeConfigurations_.AddEntriesFrom(ref input, _repeated_outcomeConfigurations_codec);
             break;
           }
         }
@@ -2504,6 +2602,1733 @@ namespace Ondewo.Vtsi {
   }
 
   /// <summary>
+  /// One conversation outcome of a campaign (&lt;code>Campaign.outcome_configurations&lt;/code>): a named value a client calculates for each call from the call&amp;apos;s NLU conversation, and how the values of the calls are summed up. The rule is the member set in &lt;code>rule&lt;/code>; exactly one must be set.
+  ///
+  /// Example: an outcome "Interested", counted over the calls, that is 1 for a call whose conversation matched the intent &lt;code>projects/&amp;lt;agent_uuid&amp;gt;/agent/intents/&amp;lt;intent_uuid&amp;gt;&lt;/code> and 0 otherwise: &lt;code>{display_name: "Interested", aggregation: CAMPAIGN_OUTCOME_AGGREGATION_SUM, specific_intents: {intents: [{name: "projects/.../intents/...", display_name: "i_interested_yes"}]}}&lt;/code>.
+  ///
+  /// Validation (&lt;code>INVALID_ARGUMENT&lt;/code> naming the field, on &lt;code>CreateCampaign&lt;/code>, &lt;code>UpdateCampaign&lt;/code> and &lt;code>CampaignAssignment.new_campaign&lt;/code>): &lt;code>display_name&lt;/code> 1 to 128 characters after trimming, unique in the campaign; &lt;code>aggregation&lt;/code> set; exactly one &lt;code>rule&lt;/code>; 1 to 50 intents, each with &lt;code>name&lt;/code> and &lt;code>display_name&lt;/code>; a non-empty regex &lt;code>pattern&lt;/code> of at most 2000 characters (ECMAScript syntax, a &lt;code>/pattern/flags&lt;/code> literal included; the server does not compile it); &lt;code>context_name&lt;/code>, &lt;code>parameter_name&lt;/code> and &lt;code>parameter_value&lt;/code> non-empty, at most 256 characters each; &lt;code>ccai_service_name&lt;/code> non-empty and &lt;code>llm_prompt&lt;/code> 1 to 16000 characters. The whole list is at most 256 KiB.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CampaignOutcomeConfiguration : pb::IMessage<CampaignOutcomeConfiguration>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CampaignOutcomeConfiguration> _parser = new pb::MessageParser<CampaignOutcomeConfiguration>(() => new CampaignOutcomeConfiguration());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CampaignOutcomeConfiguration> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[3]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeConfiguration() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeConfiguration(CampaignOutcomeConfiguration other) : this() {
+      displayName_ = other.displayName_;
+      aggregation_ = other.aggregation_;
+      switch (other.RuleCase) {
+        case RuleOneofCase.SpecificIntents:
+          SpecificIntents = other.SpecificIntents.Clone();
+          break;
+        case RuleOneofCase.RegexUserInput:
+          RegexUserInput = other.RegexUserInput.Clone();
+          break;
+        case RuleOneofCase.RegexBotAnswer:
+          RegexBotAnswer = other.RegexBotAnswer.Clone();
+          break;
+        case RuleOneofCase.MatchedParameterValue:
+          MatchedParameterValue = other.MatchedParameterValue.Clone();
+          break;
+        case RuleOneofCase.LlmAnalysis:
+          LlmAnalysis = other.LlmAnalysis.Clone();
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeConfiguration Clone() {
+      return new CampaignOutcomeConfiguration(this);
+    }
+
+    /// <summary>Field number for the "display_name" field.</summary>
+    public const int DisplayNameFieldNumber = 1;
+    private string displayName_ = "";
+    /// <summary>
+    /// Required. The name the outcome is shown under, 1 to 128 characters, unique in the campaign.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string DisplayName {
+      get { return displayName_; }
+      set {
+        displayName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "aggregation" field.</summary>
+    public const int AggregationFieldNumber = 2;
+    private global::Ondewo.Vtsi.CampaignOutcomeAggregation aggregation_ = global::Ondewo.Vtsi.CampaignOutcomeAggregation.Unspecified;
+    /// <summary>
+    /// Required. How the values of the calls are summed up.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Ondewo.Vtsi.CampaignOutcomeAggregation Aggregation {
+      get { return aggregation_; }
+      set {
+        aggregation_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "specific_intents" field.</summary>
+    public const int SpecificIntentsFieldNumber = 3;
+    /// <summary>
+    /// 1 when the conversation matched every one of these intents, 0 otherwise.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Ondewo.Vtsi.CampaignOutcomeIntents SpecificIntents {
+      get { return ruleCase_ == RuleOneofCase.SpecificIntents ? (global::Ondewo.Vtsi.CampaignOutcomeIntents) rule_ : null; }
+      set {
+        rule_ = value;
+        ruleCase_ = value == null ? RuleOneofCase.None : RuleOneofCase.SpecificIntents;
+      }
+    }
+
+    /// <summary>Field number for the "regex_user_input" field.</summary>
+    public const int RegexUserInputFieldNumber = 4;
+    /// <summary>
+    /// 1 when the pattern matches what the callee said in any turn, 0 otherwise.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Ondewo.Vtsi.CampaignOutcomeRegex RegexUserInput {
+      get { return ruleCase_ == RuleOneofCase.RegexUserInput ? (global::Ondewo.Vtsi.CampaignOutcomeRegex) rule_ : null; }
+      set {
+        rule_ = value;
+        ruleCase_ = value == null ? RuleOneofCase.None : RuleOneofCase.RegexUserInput;
+      }
+    }
+
+    /// <summary>Field number for the "regex_bot_answer" field.</summary>
+    public const int RegexBotAnswerFieldNumber = 5;
+    /// <summary>
+    /// 1 when the pattern matches what the bot answered in any turn, 0 otherwise.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Ondewo.Vtsi.CampaignOutcomeRegex RegexBotAnswer {
+      get { return ruleCase_ == RuleOneofCase.RegexBotAnswer ? (global::Ondewo.Vtsi.CampaignOutcomeRegex) rule_ : null; }
+      set {
+        rule_ = value;
+        ruleCase_ = value == null ? RuleOneofCase.None : RuleOneofCase.RegexBotAnswer;
+      }
+    }
+
+    /// <summary>Field number for the "matched_parameter_value" field.</summary>
+    public const int MatchedParameterValueFieldNumber = 6;
+    /// <summary>
+    /// 1 when the context parameter held the value in any turn, 0 otherwise.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Ondewo.Vtsi.CampaignOutcomeParameterValue MatchedParameterValue {
+      get { return ruleCase_ == RuleOneofCase.MatchedParameterValue ? (global::Ondewo.Vtsi.CampaignOutcomeParameterValue) rule_ : null; }
+      set {
+        rule_ = value;
+        ruleCase_ = value == null ? RuleOneofCase.None : RuleOneofCase.MatchedParameterValue;
+      }
+    }
+
+    /// <summary>Field number for the "llm_analysis" field.</summary>
+    public const int LlmAnalysisFieldNumber = 7;
+    /// <summary>
+    /// A text: the answer of an LLM to the prompt about the conversation, for a finished call.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Ondewo.Vtsi.CampaignOutcomeLlmAnalysis LlmAnalysis {
+      get { return ruleCase_ == RuleOneofCase.LlmAnalysis ? (global::Ondewo.Vtsi.CampaignOutcomeLlmAnalysis) rule_ : null; }
+      set {
+        rule_ = value;
+        ruleCase_ = value == null ? RuleOneofCase.None : RuleOneofCase.LlmAnalysis;
+      }
+    }
+
+    private object rule_;
+    /// <summary>Enum of possible cases for the "rule" oneof.</summary>
+    public enum RuleOneofCase {
+      None = 0,
+      SpecificIntents = 3,
+      RegexUserInput = 4,
+      RegexBotAnswer = 5,
+      MatchedParameterValue = 6,
+      LlmAnalysis = 7,
+    }
+    private RuleOneofCase ruleCase_ = RuleOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public RuleOneofCase RuleCase {
+      get { return ruleCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearRule() {
+      ruleCase_ = RuleOneofCase.None;
+      rule_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CampaignOutcomeConfiguration);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CampaignOutcomeConfiguration other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (DisplayName != other.DisplayName) return false;
+      if (Aggregation != other.Aggregation) return false;
+      if (!object.Equals(SpecificIntents, other.SpecificIntents)) return false;
+      if (!object.Equals(RegexUserInput, other.RegexUserInput)) return false;
+      if (!object.Equals(RegexBotAnswer, other.RegexBotAnswer)) return false;
+      if (!object.Equals(MatchedParameterValue, other.MatchedParameterValue)) return false;
+      if (!object.Equals(LlmAnalysis, other.LlmAnalysis)) return false;
+      if (RuleCase != other.RuleCase) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (DisplayName.Length != 0) hash ^= DisplayName.GetHashCode();
+      if (Aggregation != global::Ondewo.Vtsi.CampaignOutcomeAggregation.Unspecified) hash ^= Aggregation.GetHashCode();
+      if (ruleCase_ == RuleOneofCase.SpecificIntents) hash ^= SpecificIntents.GetHashCode();
+      if (ruleCase_ == RuleOneofCase.RegexUserInput) hash ^= RegexUserInput.GetHashCode();
+      if (ruleCase_ == RuleOneofCase.RegexBotAnswer) hash ^= RegexBotAnswer.GetHashCode();
+      if (ruleCase_ == RuleOneofCase.MatchedParameterValue) hash ^= MatchedParameterValue.GetHashCode();
+      if (ruleCase_ == RuleOneofCase.LlmAnalysis) hash ^= LlmAnalysis.GetHashCode();
+      hash ^= (int) ruleCase_;
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (DisplayName.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(DisplayName);
+      }
+      if (Aggregation != global::Ondewo.Vtsi.CampaignOutcomeAggregation.Unspecified) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) Aggregation);
+      }
+      if (ruleCase_ == RuleOneofCase.SpecificIntents) {
+        output.WriteRawTag(26);
+        output.WriteMessage(SpecificIntents);
+      }
+      if (ruleCase_ == RuleOneofCase.RegexUserInput) {
+        output.WriteRawTag(34);
+        output.WriteMessage(RegexUserInput);
+      }
+      if (ruleCase_ == RuleOneofCase.RegexBotAnswer) {
+        output.WriteRawTag(42);
+        output.WriteMessage(RegexBotAnswer);
+      }
+      if (ruleCase_ == RuleOneofCase.MatchedParameterValue) {
+        output.WriteRawTag(50);
+        output.WriteMessage(MatchedParameterValue);
+      }
+      if (ruleCase_ == RuleOneofCase.LlmAnalysis) {
+        output.WriteRawTag(58);
+        output.WriteMessage(LlmAnalysis);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (DisplayName.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(DisplayName);
+      }
+      if (Aggregation != global::Ondewo.Vtsi.CampaignOutcomeAggregation.Unspecified) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) Aggregation);
+      }
+      if (ruleCase_ == RuleOneofCase.SpecificIntents) {
+        output.WriteRawTag(26);
+        output.WriteMessage(SpecificIntents);
+      }
+      if (ruleCase_ == RuleOneofCase.RegexUserInput) {
+        output.WriteRawTag(34);
+        output.WriteMessage(RegexUserInput);
+      }
+      if (ruleCase_ == RuleOneofCase.RegexBotAnswer) {
+        output.WriteRawTag(42);
+        output.WriteMessage(RegexBotAnswer);
+      }
+      if (ruleCase_ == RuleOneofCase.MatchedParameterValue) {
+        output.WriteRawTag(50);
+        output.WriteMessage(MatchedParameterValue);
+      }
+      if (ruleCase_ == RuleOneofCase.LlmAnalysis) {
+        output.WriteRawTag(58);
+        output.WriteMessage(LlmAnalysis);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (DisplayName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(DisplayName);
+      }
+      if (Aggregation != global::Ondewo.Vtsi.CampaignOutcomeAggregation.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Aggregation);
+      }
+      if (ruleCase_ == RuleOneofCase.SpecificIntents) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(SpecificIntents);
+      }
+      if (ruleCase_ == RuleOneofCase.RegexUserInput) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(RegexUserInput);
+      }
+      if (ruleCase_ == RuleOneofCase.RegexBotAnswer) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(RegexBotAnswer);
+      }
+      if (ruleCase_ == RuleOneofCase.MatchedParameterValue) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(MatchedParameterValue);
+      }
+      if (ruleCase_ == RuleOneofCase.LlmAnalysis) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(LlmAnalysis);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CampaignOutcomeConfiguration other) {
+      if (other == null) {
+        return;
+      }
+      if (other.DisplayName.Length != 0) {
+        DisplayName = other.DisplayName;
+      }
+      if (other.Aggregation != global::Ondewo.Vtsi.CampaignOutcomeAggregation.Unspecified) {
+        Aggregation = other.Aggregation;
+      }
+      switch (other.RuleCase) {
+        case RuleOneofCase.SpecificIntents:
+          if (SpecificIntents == null) {
+            SpecificIntents = new global::Ondewo.Vtsi.CampaignOutcomeIntents();
+          }
+          SpecificIntents.MergeFrom(other.SpecificIntents);
+          break;
+        case RuleOneofCase.RegexUserInput:
+          if (RegexUserInput == null) {
+            RegexUserInput = new global::Ondewo.Vtsi.CampaignOutcomeRegex();
+          }
+          RegexUserInput.MergeFrom(other.RegexUserInput);
+          break;
+        case RuleOneofCase.RegexBotAnswer:
+          if (RegexBotAnswer == null) {
+            RegexBotAnswer = new global::Ondewo.Vtsi.CampaignOutcomeRegex();
+          }
+          RegexBotAnswer.MergeFrom(other.RegexBotAnswer);
+          break;
+        case RuleOneofCase.MatchedParameterValue:
+          if (MatchedParameterValue == null) {
+            MatchedParameterValue = new global::Ondewo.Vtsi.CampaignOutcomeParameterValue();
+          }
+          MatchedParameterValue.MergeFrom(other.MatchedParameterValue);
+          break;
+        case RuleOneofCase.LlmAnalysis:
+          if (LlmAnalysis == null) {
+            LlmAnalysis = new global::Ondewo.Vtsi.CampaignOutcomeLlmAnalysis();
+          }
+          LlmAnalysis.MergeFrom(other.LlmAnalysis);
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            DisplayName = input.ReadString();
+            break;
+          }
+          case 16: {
+            Aggregation = (global::Ondewo.Vtsi.CampaignOutcomeAggregation) input.ReadEnum();
+            break;
+          }
+          case 26: {
+            global::Ondewo.Vtsi.CampaignOutcomeIntents subBuilder = new global::Ondewo.Vtsi.CampaignOutcomeIntents();
+            if (ruleCase_ == RuleOneofCase.SpecificIntents) {
+              subBuilder.MergeFrom(SpecificIntents);
+            }
+            input.ReadMessage(subBuilder);
+            SpecificIntents = subBuilder;
+            break;
+          }
+          case 34: {
+            global::Ondewo.Vtsi.CampaignOutcomeRegex subBuilder = new global::Ondewo.Vtsi.CampaignOutcomeRegex();
+            if (ruleCase_ == RuleOneofCase.RegexUserInput) {
+              subBuilder.MergeFrom(RegexUserInput);
+            }
+            input.ReadMessage(subBuilder);
+            RegexUserInput = subBuilder;
+            break;
+          }
+          case 42: {
+            global::Ondewo.Vtsi.CampaignOutcomeRegex subBuilder = new global::Ondewo.Vtsi.CampaignOutcomeRegex();
+            if (ruleCase_ == RuleOneofCase.RegexBotAnswer) {
+              subBuilder.MergeFrom(RegexBotAnswer);
+            }
+            input.ReadMessage(subBuilder);
+            RegexBotAnswer = subBuilder;
+            break;
+          }
+          case 50: {
+            global::Ondewo.Vtsi.CampaignOutcomeParameterValue subBuilder = new global::Ondewo.Vtsi.CampaignOutcomeParameterValue();
+            if (ruleCase_ == RuleOneofCase.MatchedParameterValue) {
+              subBuilder.MergeFrom(MatchedParameterValue);
+            }
+            input.ReadMessage(subBuilder);
+            MatchedParameterValue = subBuilder;
+            break;
+          }
+          case 58: {
+            global::Ondewo.Vtsi.CampaignOutcomeLlmAnalysis subBuilder = new global::Ondewo.Vtsi.CampaignOutcomeLlmAnalysis();
+            if (ruleCase_ == RuleOneofCase.LlmAnalysis) {
+              subBuilder.MergeFrom(LlmAnalysis);
+            }
+            input.ReadMessage(subBuilder);
+            LlmAnalysis = subBuilder;
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            DisplayName = input.ReadString();
+            break;
+          }
+          case 16: {
+            Aggregation = (global::Ondewo.Vtsi.CampaignOutcomeAggregation) input.ReadEnum();
+            break;
+          }
+          case 26: {
+            global::Ondewo.Vtsi.CampaignOutcomeIntents subBuilder = new global::Ondewo.Vtsi.CampaignOutcomeIntents();
+            if (ruleCase_ == RuleOneofCase.SpecificIntents) {
+              subBuilder.MergeFrom(SpecificIntents);
+            }
+            input.ReadMessage(subBuilder);
+            SpecificIntents = subBuilder;
+            break;
+          }
+          case 34: {
+            global::Ondewo.Vtsi.CampaignOutcomeRegex subBuilder = new global::Ondewo.Vtsi.CampaignOutcomeRegex();
+            if (ruleCase_ == RuleOneofCase.RegexUserInput) {
+              subBuilder.MergeFrom(RegexUserInput);
+            }
+            input.ReadMessage(subBuilder);
+            RegexUserInput = subBuilder;
+            break;
+          }
+          case 42: {
+            global::Ondewo.Vtsi.CampaignOutcomeRegex subBuilder = new global::Ondewo.Vtsi.CampaignOutcomeRegex();
+            if (ruleCase_ == RuleOneofCase.RegexBotAnswer) {
+              subBuilder.MergeFrom(RegexBotAnswer);
+            }
+            input.ReadMessage(subBuilder);
+            RegexBotAnswer = subBuilder;
+            break;
+          }
+          case 50: {
+            global::Ondewo.Vtsi.CampaignOutcomeParameterValue subBuilder = new global::Ondewo.Vtsi.CampaignOutcomeParameterValue();
+            if (ruleCase_ == RuleOneofCase.MatchedParameterValue) {
+              subBuilder.MergeFrom(MatchedParameterValue);
+            }
+            input.ReadMessage(subBuilder);
+            MatchedParameterValue = subBuilder;
+            break;
+          }
+          case 58: {
+            global::Ondewo.Vtsi.CampaignOutcomeLlmAnalysis subBuilder = new global::Ondewo.Vtsi.CampaignOutcomeLlmAnalysis();
+            if (ruleCase_ == RuleOneofCase.LlmAnalysis) {
+              subBuilder.MergeFrom(LlmAnalysis);
+            }
+            input.ReadMessage(subBuilder);
+            LlmAnalysis = subBuilder;
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// The intents of a &lt;code>CampaignOutcomeConfiguration.specific_intents&lt;/code> rule.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CampaignOutcomeIntents : pb::IMessage<CampaignOutcomeIntents>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CampaignOutcomeIntents> _parser = new pb::MessageParser<CampaignOutcomeIntents>(() => new CampaignOutcomeIntents());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CampaignOutcomeIntents> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[4]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeIntents() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeIntents(CampaignOutcomeIntents other) : this() {
+      intents_ = other.intents_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeIntents Clone() {
+      return new CampaignOutcomeIntents(this);
+    }
+
+    /// <summary>Field number for the "intents" field.</summary>
+    public const int IntentsFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Ondewo.Vtsi.CampaignOutcomeIntent> _repeated_intents_codec
+        = pb::FieldCodec.ForMessage(10, global::Ondewo.Vtsi.CampaignOutcomeIntent.Parser);
+    private readonly pbc::RepeatedField<global::Ondewo.Vtsi.CampaignOutcomeIntent> intents_ = new pbc::RepeatedField<global::Ondewo.Vtsi.CampaignOutcomeIntent>();
+    /// <summary>
+    /// Required. 1 to 50 intents; the outcome is 1 only when the conversation matched all of them.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Ondewo.Vtsi.CampaignOutcomeIntent> Intents {
+      get { return intents_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CampaignOutcomeIntents);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CampaignOutcomeIntents other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!intents_.Equals(other.intents_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= intents_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      intents_.WriteTo(output, _repeated_intents_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      intents_.WriteTo(ref output, _repeated_intents_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += intents_.CalculateSize(_repeated_intents_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CampaignOutcomeIntents other) {
+      if (other == null) {
+        return;
+      }
+      intents_.Add(other.intents_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            intents_.AddEntriesFrom(input, _repeated_intents_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            intents_.AddEntriesFrom(ref input, _repeated_intents_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// One intent of a &lt;code>CampaignOutcomeIntents&lt;/code> rule.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CampaignOutcomeIntent : pb::IMessage<CampaignOutcomeIntent>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CampaignOutcomeIntent> _parser = new pb::MessageParser<CampaignOutcomeIntent>(() => new CampaignOutcomeIntent());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CampaignOutcomeIntent> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[5]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeIntent() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeIntent(CampaignOutcomeIntent other) : this() {
+      name_ = other.name_;
+      displayName_ = other.displayName_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeIntent Clone() {
+      return new CampaignOutcomeIntent(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. Resource name of the intent; the conversation is compared by it.
+    /// The format is: &lt;pre>&lt;code>projects/&amp;lt;project_uuid&amp;gt;/agent/intents/&amp;lt;intent_uuid&amp;gt;&lt;/code>&lt;/pre>
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "display_name" field.</summary>
+    public const int DisplayNameFieldNumber = 2;
+    private string displayName_ = "";
+    /// <summary>
+    /// Required. Display name of the intent, shown to the operator.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string DisplayName {
+      get { return displayName_; }
+      set {
+        displayName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CampaignOutcomeIntent);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CampaignOutcomeIntent other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (DisplayName != other.DisplayName) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (DisplayName.Length != 0) hash ^= DisplayName.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (DisplayName.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(DisplayName);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (DisplayName.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(DisplayName);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (DisplayName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(DisplayName);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CampaignOutcomeIntent other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.DisplayName.Length != 0) {
+        DisplayName = other.DisplayName;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            DisplayName = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            DisplayName = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// The pattern of a &lt;code>CampaignOutcomeConfiguration.regex_user_input&lt;/code> or &lt;code>regex_bot_answer&lt;/code> rule.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CampaignOutcomeRegex : pb::IMessage<CampaignOutcomeRegex>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CampaignOutcomeRegex> _parser = new pb::MessageParser<CampaignOutcomeRegex>(() => new CampaignOutcomeRegex());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CampaignOutcomeRegex> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[6]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeRegex() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeRegex(CampaignOutcomeRegex other) : this() {
+      pattern_ = other.pattern_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeRegex Clone() {
+      return new CampaignOutcomeRegex(this);
+    }
+
+    /// <summary>Field number for the "pattern" field.</summary>
+    public const int PatternFieldNumber = 1;
+    private string pattern_ = "";
+    /// <summary>
+    /// Required. ECMAScript regular expression, at most 2000 characters, either plain (&lt;code>yes|ja&lt;/code>) or
+    /// as a &lt;code>/pattern/flags&lt;/code> literal (&lt;code>/yes|ja/i&lt;/code>). Not compiled by the server.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Pattern {
+      get { return pattern_; }
+      set {
+        pattern_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CampaignOutcomeRegex);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CampaignOutcomeRegex other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Pattern != other.Pattern) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Pattern.Length != 0) hash ^= Pattern.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Pattern.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Pattern);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Pattern.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Pattern);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Pattern.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Pattern);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CampaignOutcomeRegex other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Pattern.Length != 0) {
+        Pattern = other.Pattern;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Pattern = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Pattern = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// The parameter of a &lt;code>CampaignOutcomeConfiguration.matched_parameter_value&lt;/code> rule.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CampaignOutcomeParameterValue : pb::IMessage<CampaignOutcomeParameterValue>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CampaignOutcomeParameterValue> _parser = new pb::MessageParser<CampaignOutcomeParameterValue>(() => new CampaignOutcomeParameterValue());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CampaignOutcomeParameterValue> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[7]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeParameterValue() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeParameterValue(CampaignOutcomeParameterValue other) : this() {
+      contextName_ = other.contextName_;
+      parameterName_ = other.parameterName_;
+      parameterValue_ = other.parameterValue_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeParameterValue Clone() {
+      return new CampaignOutcomeParameterValue(this);
+    }
+
+    /// <summary>Field number for the "context_name" field.</summary>
+    public const int ContextNameFieldNumber = 1;
+    private string contextName_ = "";
+    /// <summary>
+    /// Required. Name of the context, as its last segment (&lt;code>c-input&lt;/code>) or as the full context resource
+    /// name; compared by its last segment. At most 256 characters.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ContextName {
+      get { return contextName_; }
+      set {
+        contextName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parameter_name" field.</summary>
+    public const int ParameterNameFieldNumber = 2;
+    private string parameterName_ = "";
+    /// <summary>
+    /// Required. Name or display name of the parameter. At most 256 characters.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ParameterName {
+      get { return parameterName_; }
+      set {
+        parameterName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parameter_value" field.</summary>
+    public const int ParameterValueFieldNumber = 3;
+    private string parameterValue_ = "";
+    /// <summary>
+    /// Required. The value the parameter must hold (its value or its original value). At most 256 characters.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ParameterValue {
+      get { return parameterValue_; }
+      set {
+        parameterValue_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CampaignOutcomeParameterValue);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CampaignOutcomeParameterValue other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (ContextName != other.ContextName) return false;
+      if (ParameterName != other.ParameterName) return false;
+      if (ParameterValue != other.ParameterValue) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (ContextName.Length != 0) hash ^= ContextName.GetHashCode();
+      if (ParameterName.Length != 0) hash ^= ParameterName.GetHashCode();
+      if (ParameterValue.Length != 0) hash ^= ParameterValue.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (ContextName.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(ContextName);
+      }
+      if (ParameterName.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(ParameterName);
+      }
+      if (ParameterValue.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(ParameterValue);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (ContextName.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(ContextName);
+      }
+      if (ParameterName.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(ParameterName);
+      }
+      if (ParameterValue.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(ParameterValue);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (ContextName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ContextName);
+      }
+      if (ParameterName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ParameterName);
+      }
+      if (ParameterValue.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ParameterValue);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CampaignOutcomeParameterValue other) {
+      if (other == null) {
+        return;
+      }
+      if (other.ContextName.Length != 0) {
+        ContextName = other.ContextName;
+      }
+      if (other.ParameterName.Length != 0) {
+        ParameterName = other.ParameterName;
+      }
+      if (other.ParameterValue.Length != 0) {
+        ParameterValue = other.ParameterValue;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            ContextName = input.ReadString();
+            break;
+          }
+          case 18: {
+            ParameterName = input.ReadString();
+            break;
+          }
+          case 26: {
+            ParameterValue = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            ContextName = input.ReadString();
+            break;
+          }
+          case 18: {
+            ParameterName = input.ReadString();
+            break;
+          }
+          case 26: {
+            ParameterValue = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// The prompt of a &lt;code>CampaignOutcomeConfiguration.llm_analysis&lt;/code> rule.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CampaignOutcomeLlmAnalysis : pb::IMessage<CampaignOutcomeLlmAnalysis>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CampaignOutcomeLlmAnalysis> _parser = new pb::MessageParser<CampaignOutcomeLlmAnalysis>(() => new CampaignOutcomeLlmAnalysis());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CampaignOutcomeLlmAnalysis> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[8]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeLlmAnalysis() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeLlmAnalysis(CampaignOutcomeLlmAnalysis other) : this() {
+      ccaiServiceName_ = other.ccaiServiceName_;
+      llmPrompt_ = other.llmPrompt_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CampaignOutcomeLlmAnalysis Clone() {
+      return new CampaignOutcomeLlmAnalysis(this);
+    }
+
+    /// <summary>Field number for the "ccai_service_name" field.</summary>
+    public const int CcaiServiceNameFieldNumber = 1;
+    private string ccaiServiceName_ = "";
+    /// <summary>
+    /// Required. Resource name of the CCAI service whose LLM answers the prompt. A name, never a credential.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string CcaiServiceName {
+      get { return ccaiServiceName_; }
+      set {
+        ccaiServiceName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "llm_prompt" field.</summary>
+    public const int LlmPromptFieldNumber = 2;
+    private string llmPrompt_ = "";
+    /// <summary>
+    /// Required. The question asked about the conversation, 1 to 16000 characters.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string LlmPrompt {
+      get { return llmPrompt_; }
+      set {
+        llmPrompt_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CampaignOutcomeLlmAnalysis);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CampaignOutcomeLlmAnalysis other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (CcaiServiceName != other.CcaiServiceName) return false;
+      if (LlmPrompt != other.LlmPrompt) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (CcaiServiceName.Length != 0) hash ^= CcaiServiceName.GetHashCode();
+      if (LlmPrompt.Length != 0) hash ^= LlmPrompt.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (CcaiServiceName.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(CcaiServiceName);
+      }
+      if (LlmPrompt.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(LlmPrompt);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (CcaiServiceName.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(CcaiServiceName);
+      }
+      if (LlmPrompt.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(LlmPrompt);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (CcaiServiceName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(CcaiServiceName);
+      }
+      if (LlmPrompt.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(LlmPrompt);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CampaignOutcomeLlmAnalysis other) {
+      if (other == null) {
+        return;
+      }
+      if (other.CcaiServiceName.Length != 0) {
+        CcaiServiceName = other.CcaiServiceName;
+      }
+      if (other.LlmPrompt.Length != 0) {
+        LlmPrompt = other.LlmPrompt;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            CcaiServiceName = input.ReadString();
+            break;
+          }
+          case 18: {
+            LlmPrompt = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            CcaiServiceName = input.ReadString();
+            break;
+          }
+          case 18: {
+            LlmPrompt = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// Progress of a campaign. Every call of the campaign is counted in exactly one of &lt;code>not_started&lt;/code>, &lt;code>in_progress&lt;/code>, &lt;code>retry_pending&lt;/code>, &lt;code>completed&lt;/code>, &lt;code>failed&lt;/code> and &lt;code>cancelled&lt;/code>; their sum is &lt;code>total&lt;/code>.
   ///
   /// Read as the four buckets "completed / failed / in progress / not started" (e.g. 100 calls: 20 completed, 30 failed, 10 in progress, 40 not started):
@@ -2527,7 +4352,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[3]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[9]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3265,7 +5090,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[4]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[10]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3808,7 +5633,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[5]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[11]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4922,7 +6747,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[6]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[12]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5000,7 +6825,8 @@ namespace Ondewo.Vtsi {
     /// Create a new campaign with these settings, in the enclosing request&amp;apos;s project, and add the
     /// calls to it. Only &lt;code>display_name&lt;/code>, &lt;code>max_parallel_calls&lt;/code>,
     /// &lt;code>max_attempts&lt;/code>, &lt;code>retry_delay&lt;/code>, &lt;code>campaign_common_services_config&lt;/code>,
-    /// &lt;code>campaign_sip_caller_config&lt;/code> and &lt;code>calling_window&lt;/code> are read; output-only fields
+    /// &lt;code>campaign_sip_caller_config&lt;/code>, &lt;code>calling_window&lt;/code> and
+    /// &lt;code>outcome_configurations&lt;/code> are read; output-only fields
     /// (&lt;code>calling_window.next_window_start&lt;/code> included) must be unset. Its call defaults are
     /// checked as on &lt;code>CreateCampaign&lt;/code> and then apply to the calls of this request and to every
     /// later call of the campaign exactly as described at
@@ -5337,7 +7163,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[7]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[13]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5708,7 +7534,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[8]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[14]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6117,7 +7943,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[9]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[15]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6174,7 +8000,9 @@ namespace Ondewo.Vtsi {
     /// &lt;code>retry_delay&lt;/code>, &lt;code>campaign_common_services_config&lt;/code> and
     /// &lt;code>campaign_sip_caller_config&lt;/code>, the last two also as any nested sub-path (e.g.
     /// &lt;code>campaign_common_services_config.nlu_vtsi_config.agent_name&lt;/code>,
-    /// &lt;code>campaign_sip_caller_config.sip_headers&lt;/code>). An empty mask, or an unknown, output-only
+    /// &lt;code>campaign_sip_caller_config.sip_headers&lt;/code>), &lt;code>calling_window&lt;/code> (see
+    /// &lt;code>Campaign.calling_window&lt;/code>) and &lt;code>outcome_configurations&lt;/code>, which replaces the whole
+    /// list (a path below it is rejected). An empty mask, or an unknown, output-only
     /// or immutable path (a nested path is checked against the message type it names), is rejected
     /// with &lt;code>INVALID_ARGUMENT&lt;/code> naming the path. A path in the mask with an unset value
     /// writes the create default (&lt;code>display_name&lt;/code> empty writes
@@ -6486,7 +8314,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[10]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[16]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6937,7 +8765,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[11]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[17]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7221,7 +9049,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[12]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[18]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7690,7 +9518,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[13]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[19]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7812,9 +9640,10 @@ namespace Ondewo.Vtsi {
     /// relative to the &lt;code>Campaign&lt;/code> message (no &lt;code>campaigns.&lt;/code> prefix), as in
     /// &lt;a href="index.html#ondewo.vtsi.GetCampaignRequest">GetCampaignRequest.field_mask&lt;/a>.
     /// &lt;code>name&lt;/code> is always populated. Unset or empty returns every field EXCEPT
-    /// &lt;code>campaign_callers&lt;/code> and &lt;code>campaign_callers_truncated&lt;/code>, which are populated only when
-    /// the mask names them explicitly (a page of full caller lists could exceed gRPC&amp;apos;s default 4 MiB message
-    /// limit). When the mask names either of them, the page holds at most 20 campaigns: a larger
+    /// &lt;code>campaign_callers&lt;/code>, &lt;code>campaign_callers_truncated&lt;/code> and
+    /// &lt;code>outcome_configurations&lt;/code>, which are populated only when the mask names them explicitly (a page
+    /// of full caller lists or outcome lists could exceed gRPC&amp;apos;s default 4 MiB message limit). When the mask
+    /// names either of the caller fields, the page holds at most 20 campaigns: a larger
     /// &lt;code>page_size&lt;/code> is clamped to 20 (not rejected). For the complete, paginated callers of one
     /// campaign use &lt;code>Calls.ListCallers&lt;/code> with the campaign selector. An unknown path is rejected with
     /// &lt;code>INVALID_ARGUMENT&lt;/code> naming it. Not part of the paging contract: a &lt;code>page_token&lt;/code> stays
@@ -8144,7 +9973,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[14]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[20]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8377,7 +10206,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[15]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[21]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8730,7 +10559,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[16]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[22]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9636,7 +11465,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[17]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[23]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9869,7 +11698,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[18]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[24]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10276,7 +12105,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[19]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[25]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10683,7 +12512,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[20]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[26]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11090,7 +12919,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[21]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[27]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11497,7 +13326,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[22]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[28]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11843,7 +13672,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[23]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[29]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11886,7 +13715,8 @@ namespace Ondewo.Vtsi {
     /// <summary>
     /// Campaigns that changed (every matching campaign in the snapshot), with their statistics. The call
     /// defaults &lt;code>campaign_common_services_config&lt;/code> and &lt;code>campaign_sip_caller_config&lt;/code>
-    /// are always left unset here; read them with &lt;code>GetCampaign&lt;/code>.
+    /// and &lt;code>outcome_configurations&lt;/code> are always left unset here; read them with
+    /// &lt;code>GetCampaign&lt;/code>.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -12220,7 +14050,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[24]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[30]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12522,7 +14352,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[25]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[31]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12812,7 +14642,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[26]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[32]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13231,7 +15061,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[27]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[33]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13536,7 +15366,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[28]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[34]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14047,7 +15877,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[29]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[35]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14395,7 +16225,7 @@ namespace Ondewo.Vtsi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[30]; }
+      get { return global::Ondewo.Vtsi.CampaignsReflection.Descriptor.MessageTypes[36]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
