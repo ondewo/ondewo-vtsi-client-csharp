@@ -45,7 +45,9 @@ ONDEWO_VTSI_VERSION=9.7.0
 
 # Submodule pins. Both are checked out by `make checkout_defined_submodule_versions`, so the
 # generated code is always reproducible from this file alone.
-ONDEWO_VTSI_API_GIT_BRANCH=tags/9.7.0
+# Development pin (OND235-255): ondewo-vtsi-api feature/OND236-120-barge-in-cancel at 105fb255, which carries
+# TranscribeRequestConfig.silero = 13. Back to tags/<version> at release.
+ONDEWO_VTSI_API_GIT_BRANCH=105fb25529167cffa056da8d9dd5779f1f91d06c
 ONDEWO_PROTO_COMPILER_GIT_BRANCH=tags/5.17.0
 
 # You need to set up an access token at https://github.com/settings/tokens - permissions are important
