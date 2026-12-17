@@ -68,12 +68,19 @@ namespace Ondewo.T2S {
             "dWRpbxgCIAEoDBIXCg9nZW5lcmF0aW9uX3RpbWUYAyABKAISFAoMYXVkaW9f",
             "bGVuZ3RoGAQgASgCEgwKBHRleHQYBSABKAkSKQoGY29uZmlnGAYgASgLMhku",
             "b25kZXdvLnQycy5SZXF1ZXN0Q29uZmlnEhcKD25vcm1hbGl6ZWRfdGV4dBgH",
-            "IAEoCRITCgtzYW1wbGVfcmF0ZRgIIAEoAiLWAQobU3RyZWFtaW5nU3ludGhl",
+            "IAEoCRITCgtzYW1wbGVfcmF0ZRgIIAEoAiLkAgobU3RyZWFtaW5nU3ludGhl",
             "c2l6ZVJlc3BvbnNlEhIKCmF1ZGlvX3V1aWQYASABKAkSDQoFYXVkaW8YAiAB",
             "KAwSFwoPZ2VuZXJhdGlvbl90aW1lGAMgASgCEhQKDGF1ZGlvX2xlbmd0aBgE",
             "IAEoAhIMCgR0ZXh0GAUgASgJEikKBmNvbmZpZxgGIAEoCzIZLm9uZGV3by50",
             "MnMuUmVxdWVzdENvbmZpZxIXCg9ub3JtYWxpemVkX3RleHQYByABKAkSEwoL",
-            "c2FtcGxlX3JhdGUYCCABKAIiPQoUTm9ybWFsaXplVGV4dFJlcXVlc3QSFwoP",
+            "c2FtcGxlX3JhdGUYCCABKAISHAoPdGV4dF9zdGFydF9jaGFyGAkgASgFSACI",
+            "AQESGgoNdGV4dF9lbmRfY2hhchgKIAEoBUgBiAEBEiwKDHdvcmRfdGltaW5n",
+            "cxgLIAMoCzIWLm9uZGV3by50MnMuV29yZFRpbWluZ0ISChBfdGV4dF9zdGFy",
+            "dF9jaGFyQhAKDl90ZXh0X2VuZF9jaGFyIqoBCgpXb3JkVGltaW5nEgwKBHdv",
+            "cmQYASABKAkSFwoPc3RhcnRfdGltZV9pbl9zGAIgASgCEhUKDWVuZF90aW1l",
+            "X2luX3MYAyABKAISHAoPdGV4dF9zdGFydF9jaGFyGAQgASgFSACIAQESGgoN",
+            "dGV4dF9lbmRfY2hhchgFIAEoBUgBiAEBQhIKEF90ZXh0X3N0YXJ0X2NoYXJC",
+            "EAoOX3RleHRfZW5kX2NoYXIiPQoUTm9ybWFsaXplVGV4dFJlcXVlc3QSFwoP",
             "dDJzX3BpcGVsaW5lX2lkGAEgASgJEgwKBHRleHQYAiABKAkiMAoVTm9ybWFs",
             "aXplVGV4dFJlc3BvbnNlEhcKD25vcm1hbGl6ZWRfdGV4dBgBIAEoCSIsChlU",
             "MlNHZXRTZXJ2aWNlSW5mb1Jlc3BvbnNlEg8KB3ZlcnNpb24YASABKAkihAEK",
@@ -267,7 +274,8 @@ namespace Ondewo.T2S {
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.T2S.T2sCloudProviderConfigMicrosoft), global::Ondewo.T2S.T2sCloudProviderConfigMicrosoft.Parser, new[]{ "UseDefaultSpeaker" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.T2S.T2sCloudProviderConfigGoogle), global::Ondewo.T2S.T2sCloudProviderConfigGoogle.Parser, new[]{ "SpeakingRate", "VolumeGainDb", "Pitch" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.T2S.SynthesizeResponse), global::Ondewo.T2S.SynthesizeResponse.Parser, new[]{ "AudioUuid", "Audio", "GenerationTime", "AudioLength", "Text", "Config", "NormalizedText", "SampleRate" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.T2S.StreamingSynthesizeResponse), global::Ondewo.T2S.StreamingSynthesizeResponse.Parser, new[]{ "AudioUuid", "Audio", "GenerationTime", "AudioLength", "Text", "Config", "NormalizedText", "SampleRate" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.T2S.StreamingSynthesizeResponse), global::Ondewo.T2S.StreamingSynthesizeResponse.Parser, new[]{ "AudioUuid", "Audio", "GenerationTime", "AudioLength", "Text", "Config", "NormalizedText", "SampleRate", "TextStartChar", "TextEndChar", "WordTimings" }, new[]{ "TextStartChar", "TextEndChar" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.T2S.WordTiming), global::Ondewo.T2S.WordTiming.Parser, new[]{ "Word", "StartTimeInS", "EndTimeInS", "TextStartChar", "TextEndChar" }, new[]{ "TextStartChar", "TextEndChar" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.T2S.NormalizeTextRequest), global::Ondewo.T2S.NormalizeTextRequest.Parser, new[]{ "T2SPipelineId", "Text" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.T2S.NormalizeTextResponse), global::Ondewo.T2S.NormalizeTextResponse.Parser, new[]{ "NormalizedText" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.T2S.T2SGetServiceInfoResponse), global::Ondewo.T2S.T2SGetServiceInfoResponse.Parser, new[]{ "Version" }, null, null, null, null),
@@ -4214,6 +4222,7 @@ namespace Ondewo.T2S {
   {
     private static readonly pb::MessageParser<StreamingSynthesizeResponse> _parser = new pb::MessageParser<StreamingSynthesizeResponse>(() => new StreamingSynthesizeResponse());
     private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pb::MessageParser<StreamingSynthesizeResponse> Parser { get { return _parser; } }
@@ -4241,6 +4250,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public StreamingSynthesizeResponse(StreamingSynthesizeResponse other) : this() {
+      _hasBits0 = other._hasBits0;
       audioUuid_ = other.audioUuid_;
       audio_ = other.audio_;
       generationTime_ = other.generationTime_;
@@ -4249,6 +4259,9 @@ namespace Ondewo.T2S {
       config_ = other.config_ != null ? other.config_.Clone() : null;
       normalizedText_ = other.normalizedText_;
       sampleRate_ = other.sampleRate_;
+      textStartChar_ = other.textStartChar_;
+      textEndChar_ = other.textEndChar_;
+      wordTimings_ = other.wordTimings_.Clone();
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -4378,6 +4391,84 @@ namespace Ondewo.T2S {
       }
     }
 
+    /// <summary>Field number for the "text_start_char" field.</summary>
+    public const int TextStartCharFieldNumber = 9;
+    private readonly static int TextStartCharDefaultValue = 0;
+
+    private int textStartChar_;
+    /// <summary>
+    /// Optional. Unicode code point offset into StreamingSynthesizeRequest.text (the text exactly as received,
+    /// markup included) where the text this response's audio speaks starts. Unset when the server could not
+    /// align it. Code points, not UTF-16 code units: a JavaScript client must convert.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int TextStartChar {
+      get { if ((_hasBits0 & 1) != 0) { return textStartChar_; } else { return TextStartCharDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        textStartChar_ = value;
+      }
+    }
+    /// <summary>Gets whether the "text_start_char" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasTextStartChar {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "text_start_char" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearTextStartChar() {
+      _hasBits0 &= ~1;
+    }
+
+    /// <summary>Field number for the "text_end_char" field.</summary>
+    public const int TextEndCharFieldNumber = 10;
+    private readonly static int TextEndCharDefaultValue = 0;
+
+    private int textEndChar_;
+    /// <summary>
+    /// Optional. Exclusive end offset of the spoken text, same unit and same text as text_start_char.
+    /// Set if and only if text_start_char is set.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int TextEndChar {
+      get { if ((_hasBits0 & 2) != 0) { return textEndChar_; } else { return TextEndCharDefaultValue; } }
+      set {
+        _hasBits0 |= 2;
+        textEndChar_ = value;
+      }
+    }
+    /// <summary>Gets whether the "text_end_char" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasTextEndChar {
+      get { return (_hasBits0 & 2) != 0; }
+    }
+    /// <summary>Clears the value of the "text_end_char" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearTextEndChar() {
+      _hasBits0 &= ~2;
+    }
+
+    /// <summary>Field number for the "word_timings" field.</summary>
+    public const int WordTimingsFieldNumber = 11;
+    private static readonly pb::FieldCodec<global::Ondewo.T2S.WordTiming> _repeated_wordTimings_codec
+        = pb::FieldCodec.ForMessage(90, global::Ondewo.T2S.WordTiming.Parser);
+    private readonly pbc::RepeatedField<global::Ondewo.T2S.WordTiming> wordTimings_ = new pbc::RepeatedField<global::Ondewo.T2S.WordTiming>();
+    /// <summary>
+    /// Optional. Timing of every word spoken in this response's audio, in playback order. Empty when the voice
+    /// reports no durations (cloud voices, a model exported without durations, a cache hit).
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Ondewo.T2S.WordTiming> WordTimings {
+      get { return wordTimings_; }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -4401,6 +4492,9 @@ namespace Ondewo.T2S {
       if (!object.Equals(Config, other.Config)) return false;
       if (NormalizedText != other.NormalizedText) return false;
       if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(SampleRate, other.SampleRate)) return false;
+      if (TextStartChar != other.TextStartChar) return false;
+      if (TextEndChar != other.TextEndChar) return false;
+      if(!wordTimings_.Equals(other.wordTimings_)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -4416,6 +4510,9 @@ namespace Ondewo.T2S {
       if (config_ != null) hash ^= Config.GetHashCode();
       if (NormalizedText.Length != 0) hash ^= NormalizedText.GetHashCode();
       if (SampleRate != 0F) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(SampleRate);
+      if (HasTextStartChar) hash ^= TextStartChar.GetHashCode();
+      if (HasTextEndChar) hash ^= TextEndChar.GetHashCode();
+      hash ^= wordTimings_.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -4466,6 +4563,15 @@ namespace Ondewo.T2S {
         output.WriteRawTag(69);
         output.WriteFloat(SampleRate);
       }
+      if (HasTextStartChar) {
+        output.WriteRawTag(72);
+        output.WriteInt32(TextStartChar);
+      }
+      if (HasTextEndChar) {
+        output.WriteRawTag(80);
+        output.WriteInt32(TextEndChar);
+      }
+      wordTimings_.WriteTo(output, _repeated_wordTimings_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -4508,6 +4614,15 @@ namespace Ondewo.T2S {
         output.WriteRawTag(69);
         output.WriteFloat(SampleRate);
       }
+      if (HasTextStartChar) {
+        output.WriteRawTag(72);
+        output.WriteInt32(TextStartChar);
+      }
+      if (HasTextEndChar) {
+        output.WriteRawTag(80);
+        output.WriteInt32(TextEndChar);
+      }
+      wordTimings_.WriteTo(ref output, _repeated_wordTimings_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -4542,6 +4657,13 @@ namespace Ondewo.T2S {
       if (SampleRate != 0F) {
         size += 1 + 4;
       }
+      if (HasTextStartChar) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(TextStartChar);
+      }
+      if (HasTextEndChar) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(TextEndChar);
+      }
+      size += wordTimings_.CalculateSize(_repeated_wordTimings_codec);
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -4581,6 +4703,13 @@ namespace Ondewo.T2S {
       if (other.SampleRate != 0F) {
         SampleRate = other.SampleRate;
       }
+      if (other.HasTextStartChar) {
+        TextStartChar = other.TextStartChar;
+      }
+      if (other.HasTextEndChar) {
+        TextEndChar = other.TextEndChar;
+      }
+      wordTimings_.Add(other.wordTimings_);
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -4633,6 +4762,18 @@ namespace Ondewo.T2S {
           }
           case 69: {
             SampleRate = input.ReadFloat();
+            break;
+          }
+          case 72: {
+            TextStartChar = input.ReadInt32();
+            break;
+          }
+          case 80: {
+            TextEndChar = input.ReadInt32();
+            break;
+          }
+          case 90: {
+            wordTimings_.AddEntriesFrom(input, _repeated_wordTimings_codec);
             break;
           }
         }
@@ -4689,6 +4830,416 @@ namespace Ondewo.T2S {
             SampleRate = input.ReadFloat();
             break;
           }
+          case 72: {
+            TextStartChar = input.ReadInt32();
+            break;
+          }
+          case 80: {
+            TextEndChar = input.ReadInt32();
+            break;
+          }
+          case 90: {
+            wordTimings_.AddEntriesFrom(ref input, _repeated_wordTimings_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// &lt;p>WordTiming message is used to report when one word is spoken inside a StreamingSynthesizeResponse's
+  /// audio.&lt;/p>
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class WordTiming : pb::IMessage<WordTiming>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<WordTiming> _parser = new pb::MessageParser<WordTiming>(() => new WordTiming());
+    private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<WordTiming> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[11]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public WordTiming() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public WordTiming(WordTiming other) : this() {
+      _hasBits0 = other._hasBits0;
+      word_ = other.word_;
+      startTimeInS_ = other.startTimeInS_;
+      endTimeInS_ = other.endTimeInS_;
+      textStartChar_ = other.textStartChar_;
+      textEndChar_ = other.textEndChar_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public WordTiming Clone() {
+      return new WordTiming(this);
+    }
+
+    /// <summary>Field number for the "word" field.</summary>
+    public const int WordFieldNumber = 1;
+    private string word_ = "";
+    /// <summary>
+    /// The word as spoken (its normalized form).
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Word {
+      get { return word_; }
+      set {
+        word_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "start_time_in_s" field.</summary>
+    public const int StartTimeInSFieldNumber = 2;
+    private float startTimeInS_;
+    /// <summary>
+    /// Start of the word, in seconds from the start of THIS response's audio.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public float StartTimeInS {
+      get { return startTimeInS_; }
+      set {
+        startTimeInS_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "end_time_in_s" field.</summary>
+    public const int EndTimeInSFieldNumber = 3;
+    private float endTimeInS_;
+    /// <summary>
+    /// End of the word, in seconds from the start of THIS response's audio.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public float EndTimeInS {
+      get { return endTimeInS_; }
+      set {
+        endTimeInS_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "text_start_char" field.</summary>
+    public const int TextStartCharFieldNumber = 4;
+    private readonly static int TextStartCharDefaultValue = 0;
+
+    private int textStartChar_;
+    /// <summary>
+    /// Optional. Unicode code point offset into StreamingSynthesizeRequest.text where the word starts. Unset when
+    /// the word could not be mapped 1:1 onto the request text.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int TextStartChar {
+      get { if ((_hasBits0 & 1) != 0) { return textStartChar_; } else { return TextStartCharDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        textStartChar_ = value;
+      }
+    }
+    /// <summary>Gets whether the "text_start_char" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasTextStartChar {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "text_start_char" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearTextStartChar() {
+      _hasBits0 &= ~1;
+    }
+
+    /// <summary>Field number for the "text_end_char" field.</summary>
+    public const int TextEndCharFieldNumber = 5;
+    private readonly static int TextEndCharDefaultValue = 0;
+
+    private int textEndChar_;
+    /// <summary>
+    /// Optional. Exclusive end offset of the word, same unit and text. Set if and only if text_start_char is set.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int TextEndChar {
+      get { if ((_hasBits0 & 2) != 0) { return textEndChar_; } else { return TextEndCharDefaultValue; } }
+      set {
+        _hasBits0 |= 2;
+        textEndChar_ = value;
+      }
+    }
+    /// <summary>Gets whether the "text_end_char" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasTextEndChar {
+      get { return (_hasBits0 & 2) != 0; }
+    }
+    /// <summary>Clears the value of the "text_end_char" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearTextEndChar() {
+      _hasBits0 &= ~2;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as WordTiming);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(WordTiming other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Word != other.Word) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(StartTimeInS, other.StartTimeInS)) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(EndTimeInS, other.EndTimeInS)) return false;
+      if (TextStartChar != other.TextStartChar) return false;
+      if (TextEndChar != other.TextEndChar) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Word.Length != 0) hash ^= Word.GetHashCode();
+      if (StartTimeInS != 0F) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(StartTimeInS);
+      if (EndTimeInS != 0F) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(EndTimeInS);
+      if (HasTextStartChar) hash ^= TextStartChar.GetHashCode();
+      if (HasTextEndChar) hash ^= TextEndChar.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Word.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Word);
+      }
+      if (StartTimeInS != 0F) {
+        output.WriteRawTag(21);
+        output.WriteFloat(StartTimeInS);
+      }
+      if (EndTimeInS != 0F) {
+        output.WriteRawTag(29);
+        output.WriteFloat(EndTimeInS);
+      }
+      if (HasTextStartChar) {
+        output.WriteRawTag(32);
+        output.WriteInt32(TextStartChar);
+      }
+      if (HasTextEndChar) {
+        output.WriteRawTag(40);
+        output.WriteInt32(TextEndChar);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Word.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Word);
+      }
+      if (StartTimeInS != 0F) {
+        output.WriteRawTag(21);
+        output.WriteFloat(StartTimeInS);
+      }
+      if (EndTimeInS != 0F) {
+        output.WriteRawTag(29);
+        output.WriteFloat(EndTimeInS);
+      }
+      if (HasTextStartChar) {
+        output.WriteRawTag(32);
+        output.WriteInt32(TextStartChar);
+      }
+      if (HasTextEndChar) {
+        output.WriteRawTag(40);
+        output.WriteInt32(TextEndChar);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Word.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Word);
+      }
+      if (StartTimeInS != 0F) {
+        size += 1 + 4;
+      }
+      if (EndTimeInS != 0F) {
+        size += 1 + 4;
+      }
+      if (HasTextStartChar) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(TextStartChar);
+      }
+      if (HasTextEndChar) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(TextEndChar);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(WordTiming other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Word.Length != 0) {
+        Word = other.Word;
+      }
+      if (other.StartTimeInS != 0F) {
+        StartTimeInS = other.StartTimeInS;
+      }
+      if (other.EndTimeInS != 0F) {
+        EndTimeInS = other.EndTimeInS;
+      }
+      if (other.HasTextStartChar) {
+        TextStartChar = other.TextStartChar;
+      }
+      if (other.HasTextEndChar) {
+        TextEndChar = other.TextEndChar;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Word = input.ReadString();
+            break;
+          }
+          case 21: {
+            StartTimeInS = input.ReadFloat();
+            break;
+          }
+          case 29: {
+            EndTimeInS = input.ReadFloat();
+            break;
+          }
+          case 32: {
+            TextStartChar = input.ReadInt32();
+            break;
+          }
+          case 40: {
+            TextEndChar = input.ReadInt32();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Word = input.ReadString();
+            break;
+          }
+          case 21: {
+            StartTimeInS = input.ReadFloat();
+            break;
+          }
+          case 29: {
+            EndTimeInS = input.ReadFloat();
+            break;
+          }
+          case 32: {
+            TextStartChar = input.ReadInt32();
+            break;
+          }
+          case 40: {
+            TextEndChar = input.ReadInt32();
+            break;
+          }
         }
       }
     }
@@ -4714,7 +5265,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[11]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[12]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4958,7 +5509,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[12]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[13]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5162,7 +5713,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[13]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[14]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5368,7 +5919,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[14]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[15]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5678,7 +6229,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[15]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[16]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5875,7 +6426,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[16]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[17]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6156,7 +6707,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[17]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[18]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6352,7 +6903,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[18]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[19]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6633,7 +7184,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[19]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[20]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6828,7 +7379,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[20]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[21]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7033,7 +7584,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[21]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[22]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7229,7 +7780,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[22]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[23]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7433,7 +7984,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[23]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[24]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7873,7 +8424,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[24]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[25]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8277,7 +8828,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[25]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[26]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8630,7 +9181,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[26]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[27]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8892,7 +9443,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[27]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[28]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9105,7 +9656,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[28]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[29]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9408,7 +9959,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[29]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[30]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10007,7 +10558,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[30]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[31]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10440,7 +10991,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[31]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[32]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10953,7 +11504,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[32]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[33]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11386,7 +11937,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[33]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[34]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11899,7 +12450,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[34]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[35]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12272,7 +12823,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[35]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[36]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12596,7 +13147,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[36]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[37]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12840,7 +13391,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[37]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[38]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13204,7 +13755,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[38]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[39]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13448,7 +13999,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[39]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[40]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13861,7 +14412,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[40]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[41]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14274,7 +14825,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[41]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[42]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14626,7 +15177,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[42]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[43]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14950,7 +15501,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[43]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[44]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15274,7 +15825,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[44]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[45]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15638,7 +16189,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[45]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[46]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16042,7 +16593,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[46]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[47]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16524,7 +17075,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[47]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[48]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16904,7 +17455,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[48]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[49]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17188,7 +17739,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[49]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[50]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17552,7 +18103,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[50]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[51]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17756,7 +18307,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[51]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[52]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18240,7 +18791,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[52]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[53]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18444,7 +18995,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[53]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[54]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18677,7 +19228,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[54]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[55]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18921,7 +19472,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[55]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[56]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -19114,7 +19665,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[56]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[57]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -19307,7 +19858,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[57]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[58]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -19607,7 +20158,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[58]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[59]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -19842,7 +20393,7 @@ namespace Ondewo.T2S {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[59]; }
+      get { return global::Ondewo.T2S.TextToSpeechReflection.Descriptor.MessageTypes[60]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
