@@ -802,7 +802,7 @@ run_release_with_devops: ## Read credentials from devops-accounts, delete the cl
 	if [ -z "$$dir" ] || [ ! -d "$$dir" ]; then \
 		own=$$(mktemp -d "$${TMPDIR:-/tmp}/${DEVOPS_ACCOUNT_GIT}.XXXXXX") ; \
 		trap 'rm -rf "$$own"' EXIT INT TERM ; \
-		git clone --quiet --depth 1 git@bitbucket.org:ondewo/${DEVOPS_ACCOUNT_GIT}.git "$$own" ; \
+		git clone --quiet --depth 1 git@ssh.bitbucket.org:ondewo/${DEVOPS_ACCOUNT_GIT}.git "$$own" ; \
 		dir="$$own" ; \
 	fi ; \
 	set -a ; \
